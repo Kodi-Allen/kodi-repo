@@ -43,7 +43,7 @@ Versions below match the repository's published add-on feeds.
 | **[MPLS STRM Player](plugin.video.mpls.strm.player)** | Play Blu-ray/UHD MPLS playlists from `.strm` files and create STRM files using thediscdb.com. | `4.1.0` | Video add-ons |
 | **[Artwork Beef](script.artwork.beef)** | Download and manage extra artwork for movies, TV shows and music. This distribution includes Python 3 and Kodi Omega fixes. | `0.28.10` | Program add-ons |
 | **[MyMovies Back Artwork Copy](script.mymovies.backcopy/README.md)** | Copy `mymovies-back.jpg` to `back.jpg` in your video library folders, manually or on a schedule. | `1.3.0` | Program add-ons |
-| **[Aeon Tajo Tweaked](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked)** | Restores the classic Aeon Tajo Leia-style horizontal home menu and bold typography on Kodi 21 Omega, with maintained Live TV/PVR fixes. | `1.0.1` | Look and feel → Skin |
+| **[Aeon Tajo Tweaked](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked)** | Restores the classic Aeon Tajo Leia-style horizontal home menu and bold typography on Kodi 21 Omega, with maintained Live TV/PVR fixes. | `1.0.2` | Look and feel → Skin |
 | **[Aeon Tajo (original ID)](https://github.com/Kodi-Allen/kodi-repo/releases/tag/skin.aeon.tajo)** | Earlier Aeon Tajo package by manfeed, retained separately for existing installations. | `7.7.4` | Look and feel → Skin |
 
 The repository add-on itself is **Kodi Allen Repository `1.0.1`**.
