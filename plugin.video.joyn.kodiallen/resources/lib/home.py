@@ -23,8 +23,6 @@ START_PAGE = '/'
 # Rows 2-4 below the first: the next poster rows of Joyn's start page, in
 # its order.
 MORE_ROWS = (110, 120, 130)
-# Joyn's hero row: the editorial titles the start page leads with.
-HERO = 'HeroLane'
 RETURN_HOME = 'joyn.return.home'
 
 
@@ -75,14 +73,8 @@ class JoynHome(xbmcgui.WindowXML):
         rows, featured = [], []
         try:
             blocks = self.addon.page(START_PAGE)
-            for block in blocks:
-                if block.get('__typename') == HERO:
-                    for asset in block.get('assets') or []:
-                        info = self.addon.addAsset(asset, featured)
-                        if info is not None:
-                            featured[-1] += (self.addon.mediaUrl(info['hero']), str(info['year'] or ''),
-                                             self.addon.mediaUrl(info['logo']))
-            rows = self.addon.rows([block for block in blocks if block.get('__typename') != HERO])
+            featured = self.addon.featured(blocks)
+            rows = self.addon.rows([block for block in blocks if block.get('__typename') != catalog.HERO])
             status = '' if rows else (self.addon.localLang(30073) or
                                       'No titles available. Press Back to return.')
         except Exception as err:

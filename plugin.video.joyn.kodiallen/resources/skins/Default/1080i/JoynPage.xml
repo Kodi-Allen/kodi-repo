@@ -346,6 +346,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -371,6 +386,23 @@
                             <visible>Control.HasFocus(100)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(100)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(100)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(100) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(100)</visible>
@@ -386,6 +418,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(100)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(100)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(100)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(100) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -425,6 +474,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -450,6 +514,23 @@
                             <visible>Control.HasFocus(110)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(110)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(110)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(110) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(110)</visible>
@@ -465,6 +546,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(110)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(110)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(110)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(110) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -504,6 +602,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -529,6 +642,23 @@
                             <visible>Control.HasFocus(120)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(120)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(120)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(120) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(120)</visible>
@@ -544,6 +674,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(120)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(120)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(120)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(120) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -583,6 +730,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -608,6 +770,23 @@
                             <visible>Control.HasFocus(130)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(130)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(130)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(130) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(130)</visible>
@@ -623,6 +802,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(130)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(130)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(130)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(130) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -662,6 +858,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -687,6 +898,23 @@
                             <visible>Control.HasFocus(140)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(140)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(140)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(140) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(140)</visible>
@@ -702,6 +930,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(140)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(140)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(140)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(140) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -741,6 +986,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -766,6 +1026,23 @@
                             <visible>Control.HasFocus(150)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(150)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(150)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(150) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(150)</visible>
@@ -781,6 +1058,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(150)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(150)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(150)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(150) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -820,6 +1114,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -845,6 +1154,23 @@
                             <visible>Control.HasFocus(160)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(160)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(160)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(160) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(160)</visible>
@@ -860,6 +1186,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(160)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(160)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(160)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(160) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -899,6 +1242,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -924,6 +1282,23 @@
                             <visible>Control.HasFocus(170)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(170)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(170)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(170) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(170)</visible>
@@ -939,6 +1314,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(170)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(170)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(170)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(170) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -978,6 +1370,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1003,6 +1410,23 @@
                             <visible>Control.HasFocus(180)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(180)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(180)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(180) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(180)</visible>
@@ -1018,6 +1442,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(180)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(180)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(180)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(180) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1057,6 +1498,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1082,6 +1538,23 @@
                             <visible>Control.HasFocus(190)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(190)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(190)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(190) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(190)</visible>
@@ -1097,6 +1570,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(190)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(190)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(190)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(190) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1136,6 +1626,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1161,6 +1666,23 @@
                             <visible>Control.HasFocus(200)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(200)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(200)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(200) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(200)</visible>
@@ -1176,6 +1698,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(200)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(200)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(200)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(200) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1215,6 +1754,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1240,6 +1794,23 @@
                             <visible>Control.HasFocus(210)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(210)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(210)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(210) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(210)</visible>
@@ -1255,6 +1826,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(210)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(210)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(210)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(210) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1294,6 +1882,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1319,6 +1922,23 @@
                             <visible>Control.HasFocus(220)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(220)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(220)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(220) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(220)</visible>
@@ -1334,6 +1954,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(220)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(220)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(220)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(220) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1373,6 +2010,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1398,6 +2050,23 @@
                             <visible>Control.HasFocus(230)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(230)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(230)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(230) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(230)</visible>
@@ -1413,6 +2082,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(230)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(230)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(230)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(230) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1452,6 +2138,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1477,6 +2178,23 @@
                             <visible>Control.HasFocus(240)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(240)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(240)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(240) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(240)</visible>
@@ -1492,6 +2210,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(240)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(240)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(240)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(240) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1531,6 +2266,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1556,6 +2306,23 @@
                             <visible>Control.HasFocus(250)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(250)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(250)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(250) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(250)</visible>
@@ -1571,6 +2338,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(250)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(250)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(250)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(250) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1610,6 +2394,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1635,6 +2434,23 @@
                             <visible>Control.HasFocus(260)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(260)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(260)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(260) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(260)</visible>
@@ -1650,6 +2466,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(260)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(260)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(260)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(260) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1689,6 +2522,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1714,6 +2562,23 @@
                             <visible>Control.HasFocus(270)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(270)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(270)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(270) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(270)</visible>
@@ -1729,6 +2594,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(270)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(270)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(270)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(270) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1768,6 +2650,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1793,6 +2690,23 @@
                             <visible>Control.HasFocus(280)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(280)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(280)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(280) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(280)</visible>
@@ -1808,6 +2722,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(280)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(280)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(280)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(280) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1847,6 +2778,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1872,6 +2818,23 @@
                             <visible>Control.HasFocus(290)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(290)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(290)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(290) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(290)</visible>
@@ -1887,6 +2850,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(290)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(290)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(290)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(290) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -1926,6 +2906,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -1951,6 +2946,23 @@
                             <visible>Control.HasFocus(300)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(300)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(300)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(300) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(300)</visible>
@@ -1966,6 +2978,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(300)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(300)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(300)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(300) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2005,6 +3034,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2030,6 +3074,23 @@
                             <visible>Control.HasFocus(310)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(310)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(310)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(310) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(310)</visible>
@@ -2045,6 +3106,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(310)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(310)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(310)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(310) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2084,6 +3162,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2109,6 +3202,23 @@
                             <visible>Control.HasFocus(320)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(320)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(320)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(320) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(320)</visible>
@@ -2124,6 +3234,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(320)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(320)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(320)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(320) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2163,6 +3290,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2188,6 +3330,23 @@
                             <visible>Control.HasFocus(330)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(330)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(330)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(330) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(330)</visible>
@@ -2203,6 +3362,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(330)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(330)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(330)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(330) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2242,6 +3418,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2267,6 +3458,23 @@
                             <visible>Control.HasFocus(340)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(340)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(340)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(340) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(340)</visible>
@@ -2282,6 +3490,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(340)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(340)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(340)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(340) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2321,6 +3546,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2346,6 +3586,23 @@
                             <visible>Control.HasFocus(350)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(350) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(350)</visible>
@@ -2361,6 +3618,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(350) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2400,6 +3674,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2425,6 +3714,23 @@
                             <visible>Control.HasFocus(360)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(360) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(360)</visible>
@@ -2440,6 +3746,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(360) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2479,6 +3802,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2504,6 +3842,23 @@
                             <visible>Control.HasFocus(370)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(370) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(370)</visible>
@@ -2519,6 +3874,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(370) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2558,6 +3930,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2583,6 +3970,23 @@
                             <visible>Control.HasFocus(380)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(380) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(380)</visible>
@@ -2598,6 +4002,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(380) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2637,6 +4058,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2662,6 +4098,23 @@
                             <visible>Control.HasFocus(390)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(390) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(390)</visible>
@@ -2677,6 +4130,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(390) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2716,6 +4186,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2741,6 +4226,23 @@
                             <visible>Control.HasFocus(400)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(400) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(400)</visible>
@@ -2756,6 +4258,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(400) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>
@@ -2795,6 +4314,21 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
                     </itemlayout>
                     <focusedlayout width="288" height="420">
                         <control type="image">
@@ -2820,6 +4354,23 @@
                             <visible>Control.HasFocus(410)</visible>
                         </control>
                         <control type="image">
+                            <left>-5</left><top>80.5</top><width>274</width><height>321</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>16.5</left><top>279.5</top><width>231</width><height>103</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>3.5</left><top>270.5</top><width>257</width><height>116</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>Control.HasFocus(410) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
+                        </control>
+                        <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
                             <texture colordiffuse="FF252830">joyn-white.png</texture>
                             <visible>!Control.HasFocus(410)</visible>
@@ -2835,6 +4386,23 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>88</top><width>256</width><height>300</height>
+                            <texture colordiffuse="E6000000" flipy="true">joyn-ambient.png</texture>
+                            <visible>!Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>24</left><top>274</top><width>216</width><height>96</height>
+                            <aspectratio align="center" aligny="bottom">keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                            <visible>!Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="textbox">
+                            <left>12</left><top>266</top><width>240</width><height>108</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor><align>center</align>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                            <visible>!Control.HasFocus(410) + String.IsEmpty(ListItem.Art(clearlogo))</visible>
                         </control>
                     </focusedlayout>
                 </control>

@@ -34,6 +34,8 @@ POSTER_KINDS = (MOVIE, SERIES)
 POSTER = 'nextgen-web-heroportrait-243x365'
 BACKDROP = 'nextgen-web-primarycut-1920x1080'
 STILL = 'nextgen-web-livestill-503x283'
+HERO = 'HeroLane'         # Joyn's hero row: the titles a page leads with
+FEATURED = 10             # titles the start page's two cards go through
 PAGE_TTL = 600            # a landing page is re-read after ten minutes
 PROPERTY = 'joyn.asset'   # what a list item's page needs to open it again
 
@@ -238,9 +240,29 @@ class JoynAddon(object):
                 if KINDS.get(asset.get('__typename')) in kinds:
                     self.addAsset(asset, items)
             if items:
-                title = block.get('headline') or (heroTitle if block.get('__typename') == 'HeroLane' else '')
+                title = block.get('headline') or (heroTitle if block.get('__typename') == HERO else '')
                 rows.append((title, block.get('id'), items))
         return rows
+
+    def featured(self, blocks):
+        """[(url, item, isFolder, art, year, title art)] for the featured cards.
+
+        Joyn's hero row fills them. A region can deliver it empty; the first
+        poster row leads the page then.
+        """
+        heroes = [block for block in blocks if block.get('__typename') == HERO]
+        for block in heroes + [block for block in blocks if block.get('__typename') != HERO]:
+            cards = []
+            for asset in block.get('assets') or []:
+                if block.get('__typename') != HERO and KINDS.get(asset.get('__typename')) not in POSTER_KINDS:
+                    continue
+                info = self.addAsset(asset, cards)
+                if info is not None:
+                    cards[-1] += (self.mediaUrl(info['hero']), str(info['year'] or ''),
+                                  self.mediaUrl(info['logo']))
+            if cards:
+                return cards[:FEATURED]
+        return []
 
     # ------------------------------------------------------------- series
 

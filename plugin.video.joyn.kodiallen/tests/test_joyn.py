@@ -9,7 +9,7 @@ from unittest import mock
 
 import kodistub  # noqa: F401  (installs the Kodi stubs)
 
-from resources.lib import iptv, joyn_api, lineup, regions, routing
+from resources.lib import catalog, iptv, joyn_api, lineup, regions, routing
 
 
 class Settings(object):
@@ -186,6 +186,32 @@ class LineUpTest(unittest.TestCase):
         guide = lineup.programmes(STREAMS)
         self.assertEqual(['Now', 'Later'], [p['title'] for _, _, p in guide['orf1-at']])
         self.assertEqual([], guide['puls24-at-hd'])
+
+
+class FeaturedTest(unittest.TestCase):
+    @staticmethod
+    def lane(kind, *titles):
+        return {'__typename': kind, 'assets': [
+            {'__typename': 'Movie', 'id': title, 'title': title,
+             'primaryImage': {'url': 'https://img.example/%s/profile:x' % title},
+             'artLogoImage': {'url': 'https://img.example/%s-logo' % title}} for title in titles]}
+
+    def titles(self, *blocks):
+        return [card[1].getLabel() for card in catalog.JoynAddon('at').featured(list(blocks))]
+
+    def test_the_hero_row_fills_the_cards(self):
+        self.assertEqual(['H'], self.titles(self.lane('StandardLane', 'A'), self.lane('HeroLane', 'H')))
+
+    def test_an_empty_hero_row_falls_back_to_the_first_poster_row(self):
+        live = {'__typename': 'LiveLane', 'assets': [{'__typename': 'EpgEntry', 'id': 'x'}]}
+        blocks = (self.lane('HeroLane'), live, self.lane('StandardLane', 'A', 'B'), self.lane('StandardLane', 'C'))
+        self.assertEqual(['A', 'B'], self.titles(*blocks))
+        _, _, _, art, year, titleArt = catalog.JoynAddon('at').featured(list(blocks))[0]
+        self.assertEqual('https://img.example/A/profile:' + catalog.BACKDROP, art)
+        self.assertEqual(('', 'https://img.example/A-logo'), (year, titleArt))
+
+    def test_no_titles_leave_the_cards_empty(self):
+        self.assertEqual([], self.titles(self.lane('HeroLane')))
 
 
 class FakeApi(object):
