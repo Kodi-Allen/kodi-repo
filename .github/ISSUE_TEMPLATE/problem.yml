@@ -1,0 +1,40 @@
+name: Problem with an add-on
+description: Something does not work / Etwas funktioniert nicht
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Add-on
+      options:
+        - TubiTV
+        - Joyn
+        - Samsung TV Plus
+        - LG Channels
+        - MPLS STRM Player
+        - Artwork Beef
+        - MyMovies Back Artwork Copy
+        - VPN Proxy
+        - Aeon Tajo / Aeon Tajo Tweaked
+        - Repository, installation or updates
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions and device
+      placeholder: Add-on 0.1.4, Kodi 21.2, Android TV
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: Name the title or channel and the steps that lead there. English or German.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Kodi log
+      description: Optional. Remove passwords, tokens and private addresses first.
+      render: text

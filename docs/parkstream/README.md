@@ -89,12 +89,12 @@ tested.
 Installing through the repository gives you automatic updates.
 
 1. Download the repository installer
-   [`repository.kodiallen-1.0.1.zip`](https://github.com/Kodi-Allen/kodi-repo/raw/main/repository.kodiallen/repository.kodiallen-1.0.1.zip)
+   [`repository.kodiallen-1.1.0.zip`](https://github.com/Kodi-Allen/kodi-repo/raw/main/repository.kodiallen-1.1.0.zip)
    and copy it to a location Kodi can open, for example a USB stick or a network share.
 2. Allow add-ons from outside the official Kodi repository: open **Settings → System →
    Add-ons** and switch on **Unknown sources**. Confirm the warning with **Yes**.
 3. Go back to **Settings → Add-ons**, choose **Install from zip file** and select
-   `repository.kodiallen-1.0.1.zip`. Kodi reports when the repository has been installed.
+   `repository.kodiallen-1.1.0.zip`. Kodi reports when the repository has been installed.
 4. Choose **Install from repository → Kodi Allen Repository → Video add-ons → ParkStream** and
    select **Install**.
 5. Start ParkStream from **Add-ons → Video add-ons → ParkStream**.

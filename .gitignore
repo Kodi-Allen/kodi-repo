@@ -1,12 +1,10 @@
-/repository.uhd100/
-/SCHNELLSTART.md
-/STRUKTUR.md
+# System and editor files
 @eaDir/
 Thumbs.db
-*.pyc
+.DS_Store
 __pycache__/
-/deploy/tubi-gluetun/.env
-/deploy/tubi-gluetun-privado/.env
-/deploy/tubi-gluetun-privado/config/*.ovpn
-/deploy/geotv/.env
-/deploy/geotv/config/gluetun/us/*.ovpn
+*.pyc
+
+# Private server configuration
+.env
+*.ovpn

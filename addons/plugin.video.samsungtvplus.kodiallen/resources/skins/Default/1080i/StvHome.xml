@@ -1,0 +1,2970 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol>100</defaultcontrol>
+    <backgroundcolor>FF0B0E14</backgroundcolor>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="FF0B0E14">stv-white.png</texture>
+        </control>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <aspectratio>scale</aspectratio>
+            <texture background="true">$INFO[Container(100).ListItem.Art(fanart)]</texture>
+            <fadetime>250</fadetime>
+            <visible>!Control.HasFocus(201) + !Control.HasFocus(202) + !Control.HasFocus(110) + !Control.HasFocus(120) + !Control.HasFocus(130) + !Control.HasFocus(140) + !Control.HasFocus(150) + !Control.HasFocus(160) + !Control.HasFocus(170) + !Control.HasFocus(180) + !Control.HasFocus(190) + !Control.HasFocus(200) + !Control.HasFocus(210) + !Control.HasFocus(220) + !Control.HasFocus(230) + !Control.HasFocus(240) + !Control.HasFocus(250) + !Control.HasFocus(260) + !Control.HasFocus(270) + !Control.HasFocus(280) + !Control.HasFocus(290) + !Control.HasFocus(300) + !Control.HasFocus(310) + !Control.HasFocus(320) + !Control.HasFocus(330) + !Control.HasFocus(340) + !Control.HasFocus(350) + !Control.HasFocus(360) + !Control.HasFocus(370) + !Control.HasFocus(380) + !Control.HasFocus(390) + !Control.HasFocus(400) + !Control.HasFocus(410)</visible>
+        </control>
+        <!-- One background for all rows: ListItem without a list id is the one in
+             the focused list. An image per row would stay in memory for every
+             row that ever had the focus. -->
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <aspectratio>scale</aspectratio>
+            <texture background="true">$INFO[ListItem.Art(fanart)]</texture>
+            <fadetime>250</fadetime>
+            <visible>Control.HasFocus(110) | Control.HasFocus(120) | Control.HasFocus(130) | Control.HasFocus(140) | Control.HasFocus(150) | Control.HasFocus(160) | Control.HasFocus(170) | Control.HasFocus(180) | Control.HasFocus(190) | Control.HasFocus(200) | Control.HasFocus(210) | Control.HasFocus(220) | Control.HasFocus(230) | Control.HasFocus(240) | Control.HasFocus(250) | Control.HasFocus(260) | Control.HasFocus(270) | Control.HasFocus(280) | Control.HasFocus(290) | Control.HasFocus(300) | Control.HasFocus(310) | Control.HasFocus(320) | Control.HasFocus(330) | Control.HasFocus(340) | Control.HasFocus(350) | Control.HasFocus(360) | Control.HasFocus(370) | Control.HasFocus(380) | Control.HasFocus(390) | Control.HasFocus(400) | Control.HasFocus(410)</visible>
+        </control>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <aspectratio>scale</aspectratio>
+            <texture background="true">$INFO[Window.Property(stv.featured0.art)]</texture>
+            <fadetime>250</fadetime>
+            <visible>Control.HasFocus(201)</visible>
+        </control>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <aspectratio>scale</aspectratio>
+            <texture background="true">$INFO[Window.Property(stv.featured1.art)]</texture>
+            <fadetime>250</fadetime>
+            <visible>Control.HasFocus(202)</visible>
+        </control>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="B30B0E14">stv-white.png</texture>
+        </control>
+        <!-- Ambient: Samsung TV Plus teal .65 down to 80px, fading out by 660px. -->
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>660</height>
+            <texture colordiffuse="A6143E99">stv-ambient.png</texture>
+        </control>
+        <!-- 80px header; the Samsung TV Plus logo with its wordmark beside it, aligned with the row. -->
+        <control type="image">
+            <left>100</left><top>18</top><width>179</width><height>44</height>
+            <aspectratio>keep</aspectratio>
+            <texture>stv-logo.png</texture>
+        </control>
+        <!-- Navbar right of the wordmark, text only, 44px between items.
+             Focus: white text plus a 3px underline below the text. -->
+        <control type="grouplist" id="9300">
+            <left>316</left><top>20</top><width>1108</width><height>40</height>
+            <orientation>horizontal</orientation><itemgap>37</itemgap>
+            <ondown>201</ondown>
+            <control type="button" id="301">
+                <width>auto</width><height>40</height>
+                <texturefocus border="0,0,0,3">stv-underline.png</texturefocus><texturenofocus />
+                <label>$ADDON[plugin.video.samsungtvplus.kodiallen 30210]</label><font>font13</font><textoffsetx>0</textoffsetx><aligny>center</aligny>
+                <textcolor>FFC0C0C0</textcolor><focusedcolor>FFF0F0F0</focusedcolor>
+                <ondown>201</ondown>
+            </control>
+            <control type="button" id="302">
+                <width>auto</width><height>40</height>
+                <texturefocus border="0,0,0,3">stv-underline.png</texturefocus><texturenofocus />
+                <label>$ADDON[plugin.video.samsungtvplus.kodiallen 30211]</label><font>font13</font><textoffsetx>0</textoffsetx><aligny>center</aligny>
+                <textcolor>FFC0C0C0</textcolor><focusedcolor>FFF0F0F0</focusedcolor>
+                <ondown>201</ondown>
+            </control>
+            <control type="button" id="303">
+                <width>auto</width><height>40</height>
+                <texturefocus border="0,0,0,3">stv-underline.png</texturefocus><texturenofocus />
+                <label>$ADDON[plugin.video.samsungtvplus.kodiallen 30203]</label><font>font13</font><textoffsetx>0</textoffsetx><aligny>center</aligny>
+                <textcolor>FFC0C0C0</textcolor><focusedcolor>FFF0F0F0</focusedcolor>
+                <ondown>201</ondown>
+            </control>
+        </control>
+        <control type="label">
+            <left>1440</left><top>20</top><width>380</width><height>40</height>
+            <label>[B]$INFO[Window.Property(stv.region)][/B]</label><font>font13</font>
+            <align>right</align><aligny>center</aligny><textcolor>FFC0C0C0</textcolor>
+        </control>
+        <!-- Featured and the poster rows scroll in one vertical grouplist
+             below the fixed 80px header; Kodi scrolls it to the focused row.
+             Positions inside each group are relative to that group. -->
+        <control type="grouplist" id="900">
+            <left>0</left><top>80</top><width>1920</width><height>1000</height>
+            <orientation>vertical</orientation><itemgap>0</itemgap>
+            <control type="group">
+                <height>438</height>
+                <!-- Two featured cards showing the current pair of the "featured"
+                     container (home.py sets the properties), 843x406, gap 10,
+                     spanning the row (100-1796). 16px corners via mask.
+                     Buttons 201/202 make them focusable; SELECT uses the pair item. -->
+                <control type="image">
+                    <left>97</left><top>5</top><width>849</width><height>412</height>
+                    <texture colordiffuse="FFF0F0F0" diffuse="stv-card-mask.png">stv-white.png</texture>
+                    <visible>Control.HasFocus(201)</visible>
+                </control>
+                <control type="image">
+                    <left>100</left><top>8</top><width>843</width><height>406</height>
+                    <texture colordiffuse="FF252830" diffuse="stv-card-mask.png">stv-white.png</texture>
+                </control>
+                <control type="image">
+                    <left>100</left><top>8</top><width>843</width><height>406</height>
+                    <aspectratio scalediffuse="false">scale</aspectratio>
+                    <texture background="true" diffuse="stv-card-mask.png">$INFO[Window.Property(stv.featured0.art)]</texture>
+                    <fadetime>250</fadetime>
+                </control>
+                <control type="image">
+                    <left>100</left><top>8</top><width>843</width><height>406</height>
+                    <texture colordiffuse="CC000000" diffuse="stv-card-mask.png" flipy="true">stv-ambient.png</texture>
+                </control>
+                <control type="label">
+                    <left>124</left><top>358</top><width>795</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(stv.featured0.title)][/B]$INFO[Window.Property(stv.featured0.year),[COLOR FFC0C0C0]   ,[/COLOR]]</label>
+                    <visible>String.IsEmpty(Window.Property(stv.featured0.titleart))</visible>
+                </control>
+                <!-- Samsung TV Plus art logo instead of the text title: about 40% of the card
+                     width, bottom-left above the year, never stretched. -->
+                <control type="image">
+                    <left>124</left><top>212</top><width>340</width><height>140</height>
+                    <aspectratio align="left" aligny="bottom">keep</aspectratio>
+                    <texture background="true">$INFO[Window.Property(stv.featured0.titleart)]</texture>
+                    <visible>!String.IsEmpty(Window.Property(stv.featured0.titleart))</visible>
+                </control>
+                <control type="label">
+                    <left>124</left><top>358</top><width>795</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor>
+                    <label>$INFO[Window.Property(stv.featured0.year)]</label>
+                    <visible>!String.IsEmpty(Window.Property(stv.featured0.titleart))</visible>
+                </control>
+                <control type="button" id="201">
+                    <left>100</left><top>8</top><width>843</width><height>406</height>
+                    <texturefocus /><texturenofocus /><label />
+                    <onright>202</onright><onup>301</onup><ondown>100</ondown>
+                </control>
+                <control type="image">
+                    <left>950</left><top>5</top><width>849</width><height>412</height>
+                    <texture colordiffuse="FFF0F0F0" diffuse="stv-card-mask.png">stv-white.png</texture>
+                    <visible>Control.HasFocus(202)</visible>
+                </control>
+                <control type="image">
+                    <left>953</left><top>8</top><width>843</width><height>406</height>
+                    <texture colordiffuse="FF252830" diffuse="stv-card-mask.png">stv-white.png</texture>
+                </control>
+                <control type="image">
+                    <left>953</left><top>8</top><width>843</width><height>406</height>
+                    <aspectratio scalediffuse="false">scale</aspectratio>
+                    <texture background="true" diffuse="stv-card-mask.png">$INFO[Window.Property(stv.featured1.art)]</texture>
+                    <fadetime>250</fadetime>
+                </control>
+                <control type="image">
+                    <left>953</left><top>8</top><width>843</width><height>406</height>
+                    <texture colordiffuse="CC000000" diffuse="stv-card-mask.png" flipy="true">stv-ambient.png</texture>
+                </control>
+                <control type="label">
+                    <left>977</left><top>358</top><width>795</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(stv.featured1.title)][/B]$INFO[Window.Property(stv.featured1.year),[COLOR FFC0C0C0]   ,[/COLOR]]</label>
+                    <visible>String.IsEmpty(Window.Property(stv.featured1.titleart))</visible>
+                </control>
+                <!-- Samsung TV Plus art logo instead of the text title: about 40% of the card
+                     width, bottom-left above the year, never stretched. -->
+                <control type="image">
+                    <left>977</left><top>212</top><width>340</width><height>140</height>
+                    <aspectratio align="left" aligny="bottom">keep</aspectratio>
+                    <texture background="true">$INFO[Window.Property(stv.featured1.titleart)]</texture>
+                    <visible>!String.IsEmpty(Window.Property(stv.featured1.titleart))</visible>
+                </control>
+                <control type="label">
+                    <left>977</left><top>358</top><width>795</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor>
+                    <label>$INFO[Window.Property(stv.featured1.year)]</label>
+                    <visible>!String.IsEmpty(Window.Property(stv.featured1.titleart))</visible>
+                </control>
+                <control type="button" id="202">
+                    <left>953</left><top>8</top><width>843</width><height>406</height>
+                    <texturefocus /><texturenofocus /><label />
+                    <onleft>201</onleft><onup>301</onup><ondown>100</ondown>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row)]</label>
+                </control>
+                <control type="label">
+                    <left>100</left><top>48</top><width>1720</width><height>64</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor>
+                    <label>$INFO[Window.Property(stv.status)]</label>
+                </control>
+                <!-- Six unchanged 288px cells; normal poster 256x384, gap 32.
+                     Only the focused artwork grows to 274x411 (107.03125%).
+                     Extra clipping room + offsets keep the row origin at (96,590),
+                     24px below the heading so the focus frame clears it. -->
+                <control type="list" id="100">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>100</onleft><onright>100</onright>
+                    <!-- UP goes to the featured card above: posters 1-3 / 4-6. -->
+                    <onup condition="Integer.IsLess(Container(100).Position,2)">201</onup><onup>202</onup>
+                    <ondown condition="!String.IsEmpty(Window.Property(stv.row110))">110</ondown><ondown>100</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(100)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row110))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row110)]</label>
+                </control>
+                <control type="list" id="110">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>110</onleft><onright>110</onright>
+                    <onup>100</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row120))">120</ondown><ondown>110</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(110)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row120))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row120)]</label>
+                </control>
+                <control type="list" id="120">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>120</onleft><onright>120</onright>
+                    <onup>110</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row130))">130</ondown><ondown>120</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(120)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row130))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row130)]</label>
+                </control>
+                <control type="list" id="130">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>130</onleft><onright>130</onright>
+                    <onup>120</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row140))">140</ondown><ondown>130</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(130)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row140))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row140)]</label>
+                </control>
+                <control type="list" id="140">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>140</onleft><onright>140</onright>
+                    <onup>130</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row150))">150</ondown><ondown>140</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(140)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row150))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row150)]</label>
+                </control>
+                <control type="list" id="150">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>150</onleft><onright>150</onright>
+                    <onup>140</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row160))">160</ondown><ondown>150</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(150)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row160))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row160)]</label>
+                </control>
+                <control type="list" id="160">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>160</onleft><onright>160</onright>
+                    <onup>150</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row170))">170</ondown><ondown>160</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(160)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row170))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row170)]</label>
+                </control>
+                <control type="list" id="170">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>170</onleft><onright>170</onright>
+                    <onup>160</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row180))">180</ondown><ondown>170</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(170)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row180))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row180)]</label>
+                </control>
+                <control type="list" id="180">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>180</onleft><onright>180</onright>
+                    <onup>170</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row190))">190</ondown><ondown>180</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(180)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row190))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row190)]</label>
+                </control>
+                <control type="list" id="190">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>190</onleft><onright>190</onright>
+                    <onup>180</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row200))">200</ondown><ondown>190</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(190)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row200))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row200)]</label>
+                </control>
+                <control type="list" id="200">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>200</onleft><onright>200</onright>
+                    <onup>190</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row210))">210</ondown><ondown>200</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(200)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row210))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row210)]</label>
+                </control>
+                <control type="list" id="210">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>210</onleft><onright>210</onright>
+                    <onup>200</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row220))">220</ondown><ondown>210</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(210)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row220))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row220)]</label>
+                </control>
+                <control type="list" id="220">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>220</onleft><onright>220</onright>
+                    <onup>210</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row230))">230</ondown><ondown>220</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(220)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row230))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row230)]</label>
+                </control>
+                <control type="list" id="230">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>230</onleft><onright>230</onright>
+                    <onup>220</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row240))">240</ondown><ondown>230</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(230)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row240))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row240)]</label>
+                </control>
+                <control type="list" id="240">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>240</onleft><onright>240</onright>
+                    <onup>230</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row250))">250</ondown><ondown>240</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(240)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row250))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row250)]</label>
+                </control>
+                <control type="list" id="250">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>250</onleft><onright>250</onright>
+                    <onup>240</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row260))">260</ondown><ondown>250</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(250)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row260))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row260)]</label>
+                </control>
+                <control type="list" id="260">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>260</onleft><onright>260</onright>
+                    <onup>250</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row270))">270</ondown><ondown>260</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(260)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row270))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row270)]</label>
+                </control>
+                <control type="list" id="270">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>270</onleft><onright>270</onright>
+                    <onup>260</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row280))">280</ondown><ondown>270</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(270)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row280))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row280)]</label>
+                </control>
+                <control type="list" id="280">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>280</onleft><onright>280</onright>
+                    <onup>270</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row290))">290</ondown><ondown>280</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(280)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row290))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row290)]</label>
+                </control>
+                <control type="list" id="290">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>290</onleft><onright>290</onright>
+                    <onup>280</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row300))">300</ondown><ondown>290</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(290)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row300))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row300)]</label>
+                </control>
+                <control type="list" id="300">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>300</onleft><onright>300</onright>
+                    <onup>290</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row310))">310</ondown><ondown>300</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(300)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row310))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row310)]</label>
+                </control>
+                <control type="list" id="310">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>310</onleft><onright>310</onright>
+                    <onup>300</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row320))">320</ondown><ondown>310</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(310)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row320))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row320)]</label>
+                </control>
+                <control type="list" id="320">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>320</onleft><onright>320</onright>
+                    <onup>310</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row330))">330</ondown><ondown>320</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(320)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row330))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row330)]</label>
+                </control>
+                <control type="list" id="330">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>330</onleft><onright>330</onright>
+                    <onup>320</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row340))">340</ondown><ondown>330</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(330)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row340))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row340)]</label>
+                </control>
+                <control type="list" id="340">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>340</onleft><onright>340</onright>
+                    <onup>330</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row350))">350</ondown><ondown>340</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(340)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row350))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row350)]</label>
+                </control>
+                <control type="list" id="350">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>350</onleft><onright>350</onright>
+                    <onup>340</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row360))">360</ondown><ondown>350</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row360))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row360)]</label>
+                </control>
+                <control type="list" id="360">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>360</onleft><onright>360</onright>
+                    <onup>350</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row370))">370</ondown><ondown>360</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row370))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row370)]</label>
+                </control>
+                <control type="list" id="370">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>370</onleft><onright>370</onright>
+                    <onup>360</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row380))">380</ondown><ondown>370</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row380))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row380)]</label>
+                </control>
+                <control type="list" id="380">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>380</onleft><onright>380</onright>
+                    <onup>370</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row390))">390</ondown><ondown>380</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row390))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row390)]</label>
+                </control>
+                <control type="list" id="390">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>390</onleft><onright>390</onright>
+                    <onup>380</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row400))">400</ondown><ondown>390</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row400))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row400)]</label>
+                </control>
+                <control type="list" id="400">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>400</onleft><onright>400</onright>
+                    <onup>390</onup><ondown condition="!String.IsEmpty(Window.Property(stv.row410))">410</ondown><ondown>400</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>396</height>
+                <visible>!String.IsEmpty(Window.Property(stv.row410))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>1720</width><height>48</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>$INFO[Window.Property(stv.row410)]</label>
+                </control>
+                <control type="list" id="410">
+                    <left>88</left><top>56</top><width>1728</width><height>340</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>410</onleft><onright>410</onright>
+                    <onup>400</onup><ondown>410</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="432" height="316">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="432" height="316">
+                        <control type="image">
+                            <left>0</left><top>0</top><width>408</width><height>233</height>
+                            <texture colordiffuse="FFF0F0F0">stv-white.png</texture>
+                            <visible>Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <texture colordiffuse="FF252830">stv-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>400</width><height>225</height>
+                            <aspectratio>scale</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(landscape)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>14</left><top>159</top><width>64</width><height>64</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(clearlogo)]</texture>
+                        </control>
+                        <control type="progress">
+                            <left>4</left><top>225</top><width>400</width><height>4</height>
+                            <texturebg colordiffuse="66000000">stv-white.png</texturebg>
+                            <midtexture colordiffuse="FF4C8DFF">stv-white.png</midtexture>
+                            <info>ListItem.Property(stv.progress)</info>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>236</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFF0F0F0</textcolor>
+                            <label>[B]$INFO[ListItem.Label][/B]</label>
+                        </control>
+                        <control type="label">
+                            <left>4</left><top>268</top><width>400</width><height>32</height>
+                            <font>font12</font><textcolor>FFA4A9B4</textcolor>
+                            <label>$INFO[ListItem.Label2]</label>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+        </control>
+        <!-- The rows below the first scroll the content under the header: fade it out below
+             the navbar instead of a hard cut (only while one of them has focus,
+             so the unscrolled home looks as before). -->
+        <control type="image">
+            <left>0</left><top>80</top><width>1920</width><height>64</height>
+            <texture colordiffuse="FF16378A">stv-ambient.png</texture>
+            <visible>Control.HasFocus(110) | Control.HasFocus(120) | Control.HasFocus(130) | Control.HasFocus(140) | Control.HasFocus(150) | Control.HasFocus(160) | Control.HasFocus(170) | Control.HasFocus(180) | Control.HasFocus(190) | Control.HasFocus(200) | Control.HasFocus(210) | Control.HasFocus(220) | Control.HasFocus(230) | Control.HasFocus(240) | Control.HasFocus(250) | Control.HasFocus(260) | Control.HasFocus(270) | Control.HasFocus(280) | Control.HasFocus(290) | Control.HasFocus(300) | Control.HasFocus(310) | Control.HasFocus(320) | Control.HasFocus(330) | Control.HasFocus(340) | Control.HasFocus(350) | Control.HasFocus(360) | Control.HasFocus(370) | Control.HasFocus(380) | Control.HasFocus(390) | Control.HasFocus(400) | Control.HasFocus(410)</visible>
+            <animation effect="fade" time="200">VisibleChange</animation>
+        </control>
+        <!-- Preload only: just outside the screen, so Kodi loads and caches
+             the hero the next featured step brings in. A hidden control
+             (visible=false) does not load its texture. -->
+        <control type="image">
+            <left>1920</left><top>1080</top><width>1</width><height>1</height>
+            <texture background="true">$INFO[Window.Property(stv.featured.preload)]</texture>
+        </control>
+    </controls>
+</window>

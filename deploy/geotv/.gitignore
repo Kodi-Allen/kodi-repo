@@ -1,3 +1,0 @@
-.env
-config/gluetun/us/*.ovpn
-!config/gluetun/us/.gitkeep

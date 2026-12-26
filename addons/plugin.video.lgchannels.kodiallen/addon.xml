@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.lgchannels.kodiallen" name="LG Channels" version="0.1.0" provider-name="Kodi Allen">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0"/>
+		<import addon="script.module.requests" version="2.22.0"/>
+		<import addon="inputstream.adaptive" version="2.6.0"/>
+	</requires>
+	<extension point="xbmc.python.pluginsource" library="default.py">
+		<provides>video</provides>
+	</extension>
+	<extension point="xbmc.service" library="service.py"/>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">LG Channels: free live channels for Austria, Germany, Switzerland and Italy</summary>
+		<summary lang="de_DE">LG Channels: kostenlose Live-Sender für Österreich, Deutschland, die Schweiz und Italien</summary>
+		<summary lang="it_IT">LG Channels: canali gratuiti in diretta per Austria, Germania, Svizzera e Italia</summary>
+		<description lang="en_GB">Watch the free LG Channels line-up without an LG television. Unofficial add-on, not affiliated with or endorsed by LG.
+
+* Austria, Germany, Switzerland and Italy, switched in the top right corner
+* Home with what is on now and a row for every LG category
+* Live TV guide with channel logos and a half-hour timeline
+* Favourites and search by channel name or programme
+* Optional IPTV Manager integration for the Kodi TV guide, off by default
+
+LG does not publish its programme guide for Europe. The add-on shows programmes for the channels that public guides carry, roughly half of them.</description>
+		<description lang="de_DE">Die kostenlosen Sender von LG Channels ohne LG-Fernseher. Inoffizielles Add-on, nicht mit LG verbunden.
+
+* Österreich, Deutschland, Schweiz und Italien, umschaltbar oben rechts
+* Home mit dem laufenden Programm und einer Reihe je LG-Kategorie
+* Live-TV-Programmführer mit Senderlogos und Halbstunden-Raster
+* Favoriten und Suche nach Sender oder Sendung
+* Optionale IPTV-Manager-Anbindung für Kodis TV-Bereich, standardmäßig aus
+
+LG veröffentlicht seinen Programmführer für Europa nicht. Das Add-on zeigt das Programm der Sender, die in öffentlichen Programmführern stehen, etwa die Hälfte.</description>
+		<description lang="it_IT">I canali gratuiti di LG Channels senza un televisore LG. Add-on non ufficiale, non affiliato a LG.
+
+* Austria, Germania, Svizzera e Italia, da scegliere in alto a destra
+* Home con i programmi in onda e una fila per ogni categoria LG
+* Guida TV con loghi e griglia a mezz'ora
+* Preferiti e ricerca per canale o programma
+* Integrazione opzionale con IPTV Manager per la TV di Kodi, disattivata di default
+
+LG non pubblica la sua guida TV per l'Europa. L'add-on mostra i programmi dei canali presenti nelle guide pubbliche, circa la metà.</description>
+		<disclaimer lang="en_GB">Unofficial add-on, not affiliated with or endorsed by LG. LG and the channel providers decide which channels exist and where they play; some play only in their own country.</disclaimer>
+		<disclaimer lang="de_DE">Inoffizielles Add-on, nicht mit LG verbunden. Welche Sender es gibt und wo sie laufen, entscheiden LG und die Anbieter; manche laufen nur im jeweiligen Land.</disclaimer>
+		<platform>all</platform>
+		<language>de it en</language>
+		<license>GPL-3.0-or-later</license>
+		<website>https://channel-lineup.lgchannels.com/</website>
+		<source>https://github.com/Kodi-Allen/kodi-repo/tree/main/addons/plugin.video.lgchannels.kodiallen</source>
+		<news>
+0.1.0 - First release
+- LG Channels for Austria, Germany, Switzerland and Italy
+- Home, Live TV guide, favourites and search
+- Optional IPTV Manager integration, off by default
+		</news>
+		<assets>
+			<icon>resources/images/icon.png</icon>
+			<fanart>resources/images/fanart.jpg</fanart>
+			<screenshot>resources/screenshots/home.jpg</screenshot>
+			<screenshot>resources/screenshots/live-tv.jpg</screenshot>
+			<screenshot>resources/screenshots/search.jpg</screenshot>
+		</assets>
+	</extension>
+</addon>

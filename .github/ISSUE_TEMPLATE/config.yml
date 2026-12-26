@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ParkStream
+    url: https://github.com/Kodi-Allen/plugin.video.parkstream/issues
+    about: ParkStream has its own issue list.
+  - name: Kodi itself
+    url: https://forum.kodi.tv/
+    about: Questions about Kodi in general belong in the Kodi forum.
