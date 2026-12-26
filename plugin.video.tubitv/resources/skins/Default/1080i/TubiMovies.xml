@@ -8,180 +8,15 @@
             <left>0</left><top>0</top><width>1920</width><height>1080</height>
             <texture colordiffuse="FF0B0019">tubi-white.png</texture>
         </control>
+        <!-- One background for all rows: ListItem without a list id is the one in
+             the focused list. An image per row would stay in memory for every
+             row that ever had the focus. -->
         <control type="image">
             <left>0</left><top>0</top><width>1920</width><height>1080</height>
             <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(100).ListItem.Art(fanart)]</texture>
+            <texture background="true">$INFO[ListItem.Art(fanart)]</texture>
             <fadetime>250</fadetime>
-            <visible>Control.HasFocus(100)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(110).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(110)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(120).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(120)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(130).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(130)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(140).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(140)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(150).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(150)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(160).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(160)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(170).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(170)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(180).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(180)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(190).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(190)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(200).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(200)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(210).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(210)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(220).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(220)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(230).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(230)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(240).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(240)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(250).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(250)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(260).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(260)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(270).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(270)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(280).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(280)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(290).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(290)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(300).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(300)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(310).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(310)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(320).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(320)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(330).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(330)</visible>
-        </control>
-        <control type="image">
-            <left>0</left><top>0</top><width>1920</width><height>1080</height>
-            <aspectratio>scale</aspectratio>
-            <texture background="true">$INFO[Container(340).ListItem.Art(fanart)]</texture>
-            <fadetime>250</fadetime>
-            <visible>Control.HasFocus(340)</visible>
+            <visible>Control.HasFocus(100) | Control.HasFocus(110) | Control.HasFocus(120) | Control.HasFocus(130) | Control.HasFocus(140) | Control.HasFocus(150) | Control.HasFocus(160) | Control.HasFocus(170) | Control.HasFocus(180) | Control.HasFocus(190) | Control.HasFocus(200) | Control.HasFocus(210) | Control.HasFocus(220) | Control.HasFocus(230) | Control.HasFocus(240) | Control.HasFocus(250) | Control.HasFocus(260) | Control.HasFocus(270) | Control.HasFocus(280) | Control.HasFocus(290) | Control.HasFocus(300) | Control.HasFocus(310) | Control.HasFocus(320) | Control.HasFocus(330) | Control.HasFocus(340) | Control.HasFocus(350) | Control.HasFocus(360) | Control.HasFocus(370) | Control.HasFocus(380) | Control.HasFocus(390) | Control.HasFocus(400) | Control.HasFocus(410) | Control.HasFocus(420) | Control.HasFocus(430) | Control.HasFocus(440) | Control.HasFocus(450) | Control.HasFocus(460) | Control.HasFocus(470) | Control.HasFocus(480) | Control.HasFocus(490) | Control.HasFocus(500) | Control.HasFocus(510) | Control.HasFocus(520) | Control.HasFocus(530) | Control.HasFocus(540) | Control.HasFocus(550) | Control.HasFocus(560) | Control.HasFocus(570) | Control.HasFocus(580) | Control.HasFocus(590)</visible>
         </control>
         <control type="image">
             <left>0</left><top>0</top><width>1920</width><height>1080</height>
@@ -293,7 +128,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>100</onleft><onright>100</onright><onup>302</onup><ondown>110</ondown>
+                    <onleft>100</onleft><onright>100</onright><onup>302</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row110))">110</ondown><ondown>100</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -372,7 +207,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>110</onleft><onright>110</onright><onup>100</onup><ondown>120</ondown>
+                    <onleft>110</onleft><onright>110</onright><onup>100</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row120))">120</ondown><ondown>110</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -451,7 +286,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>120</onleft><onright>120</onright><onup>110</onup><ondown>130</ondown>
+                    <onleft>120</onleft><onright>120</onright><onup>110</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row130))">130</ondown><ondown>120</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -530,7 +365,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>130</onleft><onright>130</onright><onup>120</onup><ondown>140</ondown>
+                    <onleft>130</onleft><onright>130</onright><onup>120</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row140))">140</ondown><ondown>130</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -609,7 +444,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>140</onleft><onright>140</onright><onup>130</onup><ondown>150</ondown>
+                    <onleft>140</onleft><onright>140</onright><onup>130</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row150))">150</ondown><ondown>140</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -688,7 +523,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>150</onleft><onright>150</onright><onup>140</onup><ondown>160</ondown>
+                    <onleft>150</onleft><onright>150</onright><onup>140</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row160))">160</ondown><ondown>150</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -767,7 +602,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>160</onleft><onright>160</onright><onup>150</onup><ondown>170</ondown>
+                    <onleft>160</onleft><onright>160</onright><onup>150</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row170))">170</ondown><ondown>160</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -846,7 +681,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>170</onleft><onright>170</onright><onup>160</onup><ondown>180</ondown>
+                    <onleft>170</onleft><onright>170</onright><onup>160</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row180))">180</ondown><ondown>170</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -925,7 +760,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>180</onleft><onright>180</onright><onup>170</onup><ondown>190</ondown>
+                    <onleft>180</onleft><onright>180</onright><onup>170</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row190))">190</ondown><ondown>180</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1004,7 +839,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>190</onleft><onright>190</onright><onup>180</onup><ondown>200</ondown>
+                    <onleft>190</onleft><onright>190</onright><onup>180</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row200))">200</ondown><ondown>190</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1083,7 +918,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>200</onleft><onright>200</onright><onup>190</onup><ondown>210</ondown>
+                    <onleft>200</onleft><onright>200</onright><onup>190</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row210))">210</ondown><ondown>200</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1162,7 +997,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>210</onleft><onright>210</onright><onup>200</onup><ondown>220</ondown>
+                    <onleft>210</onleft><onright>210</onright><onup>200</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row220))">220</ondown><ondown>210</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1241,7 +1076,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>220</onleft><onright>220</onright><onup>210</onup><ondown>230</ondown>
+                    <onleft>220</onleft><onright>220</onright><onup>210</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row230))">230</ondown><ondown>220</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1320,7 +1155,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>230</onleft><onright>230</onright><onup>220</onup><ondown>240</ondown>
+                    <onleft>230</onleft><onright>230</onright><onup>220</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row240))">240</ondown><ondown>230</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1399,7 +1234,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>240</onleft><onright>240</onright><onup>230</onup><ondown>250</ondown>
+                    <onleft>240</onleft><onright>240</onright><onup>230</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row250))">250</ondown><ondown>240</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1478,7 +1313,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>250</onleft><onright>250</onright><onup>240</onup><ondown>260</ondown>
+                    <onleft>250</onleft><onright>250</onright><onup>240</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row260))">260</ondown><ondown>250</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1557,7 +1392,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>260</onleft><onright>260</onright><onup>250</onup><ondown>270</ondown>
+                    <onleft>260</onleft><onright>260</onright><onup>250</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row270))">270</ondown><ondown>260</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1636,7 +1471,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>270</onleft><onright>270</onright><onup>260</onup><ondown>280</ondown>
+                    <onleft>270</onleft><onright>270</onright><onup>260</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row280))">280</ondown><ondown>270</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1715,7 +1550,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>280</onleft><onright>280</onright><onup>270</onup><ondown>290</ondown>
+                    <onleft>280</onleft><onright>280</onright><onup>270</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row290))">290</ondown><ondown>280</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1794,7 +1629,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>290</onleft><onright>290</onright><onup>280</onup><ondown>300</ondown>
+                    <onleft>290</onleft><onright>290</onright><onup>280</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row300))">300</ondown><ondown>290</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1873,7 +1708,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>300</onleft><onright>300</onright><onup>290</onup><ondown>310</ondown>
+                    <onleft>300</onleft><onright>300</onright><onup>290</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row310))">310</ondown><ondown>300</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -1952,7 +1787,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>310</onleft><onright>310</onright><onup>300</onup><ondown>320</ondown>
+                    <onleft>310</onleft><onright>310</onright><onup>300</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row320))">320</ondown><ondown>310</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -2031,7 +1866,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>320</onleft><onright>320</onright><onup>310</onup><ondown>330</ondown>
+                    <onleft>320</onleft><onright>320</onright><onup>310</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row330))">330</ondown><ondown>320</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -2110,7 +1945,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>330</onleft><onright>330</onright><onup>320</onup><ondown>340</ondown>
+                    <onleft>330</onleft><onright>330</onright><onup>320</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row340))">340</ondown><ondown>330</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -2189,7 +2024,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>340</onleft><onright>340</onright><onup>330</onup><ondown>340</ondown>
+                    <onleft>340</onleft><onright>340</onright><onup>330</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row350))">350</ondown><ondown>340</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -2246,6 +2081,1981 @@
                             <aspectratio>keep</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(340)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row350))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row350)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(350).ListItem.Label]$INFO[Container(350).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(350)</visible>
+                </control>
+                <control type="list" id="350">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>350</onleft><onright>350</onright><onup>340</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row360))">360</ondown><ondown>350</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(350)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(350)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row360))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row360)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(360).ListItem.Label]$INFO[Container(360).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(360)</visible>
+                </control>
+                <control type="list" id="360">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>360</onleft><onright>360</onright><onup>350</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row370))">370</ondown><ondown>360</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(360)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(360)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row370))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row370)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(370).ListItem.Label]$INFO[Container(370).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(370)</visible>
+                </control>
+                <control type="list" id="370">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>370</onleft><onright>370</onright><onup>360</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row380))">380</ondown><ondown>370</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(370)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(370)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row380))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row380)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(380).ListItem.Label]$INFO[Container(380).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(380)</visible>
+                </control>
+                <control type="list" id="380">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>380</onleft><onright>380</onright><onup>370</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row390))">390</ondown><ondown>380</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(380)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(380)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row390))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row390)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(390).ListItem.Label]$INFO[Container(390).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(390)</visible>
+                </control>
+                <control type="list" id="390">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>390</onleft><onright>390</onright><onup>380</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row400))">400</ondown><ondown>390</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(390)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(390)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row400))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row400)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(400).ListItem.Label]$INFO[Container(400).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(400)</visible>
+                </control>
+                <control type="list" id="400">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>400</onleft><onright>400</onright><onup>390</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row410))">410</ondown><ondown>400</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(400)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(400)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row410))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row410)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(410).ListItem.Label]$INFO[Container(410).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(410)</visible>
+                </control>
+                <control type="list" id="410">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>410</onleft><onright>410</onright><onup>400</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row420))">420</ondown><ondown>410</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(410)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(410)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row420))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row420)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(420).ListItem.Label]$INFO[Container(420).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(420)</visible>
+                </control>
+                <control type="list" id="420">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>420</onleft><onright>420</onright><onup>410</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row430))">430</ondown><ondown>420</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(420)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(420)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(420)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(420)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(420)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(420)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(420)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row430))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row430)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(430).ListItem.Label]$INFO[Container(430).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(430)</visible>
+                </control>
+                <control type="list" id="430">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>430</onleft><onright>430</onright><onup>420</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row440))">440</ondown><ondown>430</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(430)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(430)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(430)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(430)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(430)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(430)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(430)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row440))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row440)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(440).ListItem.Label]$INFO[Container(440).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(440)</visible>
+                </control>
+                <control type="list" id="440">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>440</onleft><onright>440</onright><onup>430</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row450))">450</ondown><ondown>440</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(440)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(440)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(440)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(440)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(440)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(440)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(440)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row450))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row450)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(450).ListItem.Label]$INFO[Container(450).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(450)</visible>
+                </control>
+                <control type="list" id="450">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>450</onleft><onright>450</onright><onup>440</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row460))">460</ondown><ondown>450</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(450)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(450)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(450)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(450)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(450)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(450)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(450)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row460))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row460)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(460).ListItem.Label]$INFO[Container(460).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(460)</visible>
+                </control>
+                <control type="list" id="460">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>460</onleft><onright>460</onright><onup>450</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row470))">470</ondown><ondown>460</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(460)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(460)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(460)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(460)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(460)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(460)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(460)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row470))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row470)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(470).ListItem.Label]$INFO[Container(470).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(470)</visible>
+                </control>
+                <control type="list" id="470">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>470</onleft><onright>470</onright><onup>460</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row480))">480</ondown><ondown>470</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(470)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(470)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(470)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(470)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(470)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(470)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(470)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row480))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row480)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(480).ListItem.Label]$INFO[Container(480).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(480)</visible>
+                </control>
+                <control type="list" id="480">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>480</onleft><onright>480</onright><onup>470</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row490))">490</ondown><ondown>480</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(480)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(480)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(480)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(480)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(480)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(480)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(480)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row490))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row490)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(490).ListItem.Label]$INFO[Container(490).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(490)</visible>
+                </control>
+                <control type="list" id="490">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>490</onleft><onright>490</onright><onup>480</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row500))">500</ondown><ondown>490</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(490)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(490)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(490)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(490)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(490)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(490)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(490)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row500))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row500)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(500).ListItem.Label]$INFO[Container(500).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(500)</visible>
+                </control>
+                <control type="list" id="500">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>500</onleft><onright>500</onright><onup>490</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row510))">510</ondown><ondown>500</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(500)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(500)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(500)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(500)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(500)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(500)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(500)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row510))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row510)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(510).ListItem.Label]$INFO[Container(510).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(510)</visible>
+                </control>
+                <control type="list" id="510">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>510</onleft><onright>510</onright><onup>500</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row520))">520</ondown><ondown>510</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(510)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(510)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(510)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(510)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(510)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(510)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(510)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row520))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row520)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(520).ListItem.Label]$INFO[Container(520).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(520)</visible>
+                </control>
+                <control type="list" id="520">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>520</onleft><onright>520</onright><onup>510</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row530))">530</ondown><ondown>520</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(520)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(520)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(520)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(520)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(520)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(520)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(520)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row530))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row530)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(530).ListItem.Label]$INFO[Container(530).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(530)</visible>
+                </control>
+                <control type="list" id="530">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>530</onleft><onright>530</onright><onup>520</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row540))">540</ondown><ondown>530</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(530)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(530)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(530)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(530)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(530)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(530)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(530)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row540))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row540)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(540).ListItem.Label]$INFO[Container(540).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(540)</visible>
+                </control>
+                <control type="list" id="540">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>540</onleft><onright>540</onright><onup>530</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row550))">550</ondown><ondown>540</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(540)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(540)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(540)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(540)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(540)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(540)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(540)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row550))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row550)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(550).ListItem.Label]$INFO[Container(550).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(550)</visible>
+                </control>
+                <control type="list" id="550">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>550</onleft><onright>550</onright><onup>540</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row560))">560</ondown><ondown>550</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(550)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(550)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(550)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(550)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(550)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(550)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(550)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row560))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row560)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(560).ListItem.Label]$INFO[Container(560).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(560)</visible>
+                </control>
+                <control type="list" id="560">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>560</onleft><onright>560</onright><onup>550</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row570))">570</ondown><ondown>560</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(560)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(560)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(560)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(560)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(560)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(560)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(560)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row570))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row570)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(570).ListItem.Label]$INFO[Container(570).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(570)</visible>
+                </control>
+                <control type="list" id="570">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>570</onleft><onright>570</onright><onup>560</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row580))">580</ondown><ondown>570</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(570)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(570)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(570)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(570)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(570)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(570)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(570)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row580))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row580)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(580).ListItem.Label]$INFO[Container(580).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(580)</visible>
+                </control>
+                <control type="list" id="580">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>580</onleft><onright>580</onright><onup>570</onup><ondown condition="!String.IsEmpty(Window.Property(tubi.movies.row590))">590</ondown><ondown>580</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(580)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(580)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(580)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(580)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(580)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(580)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(580)</visible>
+                        </control>
+                    </focusedlayout>
+                </control>
+            </control>
+            <control type="group">
+                <height>476</height>
+                <visible>!String.IsEmpty(Window.Property(tubi.movies.row590))</visible>
+                <control type="label">
+                    <left>100</left><top>0</top><width>700</width><height>40</height>
+                    <font>font13</font><textcolor>FFF0F0F0</textcolor>
+                    <label>[B]$INFO[Window.Property(tubi.movies.row590)][/B]</label>
+                </control>
+                <control type="label">
+                    <left>800</left><top>0</top><width>1020</width><height>40</height>
+                    <font>font13</font><textcolor>FFC0C0C0</textcolor><align>right</align>
+                    <label>$INFO[Container(590).ListItem.Label]$INFO[Container(590).ListItem.Year,  ·  ,]</label>
+                    <visible>Control.HasFocus(590)</visible>
+                </control>
+                <control type="list" id="590">
+                    <left>88</left><top>40</top><width>1728</width><height>436</height>
+                    <offsetx>8</offsetx><offsety>16</offsety>
+                    <orientation>horizontal</orientation>
+                    <onleft>590</onleft><onright>590</onright><onup>580</onup><ondown>590</ondown>
+                    <scrolltime>0</scrolltime>
+                    <itemlayout width="288" height="420">
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                        </control>
+                    </itemlayout>
+                    <focusedlayout width="288" height="420">
+                        <control type="image">
+                            <left>-8</left><top>-12.5</top><width>280</width><height>417</height>
+                            <texture colordiffuse="FFF0F0F0">tubi-white.png</texture>
+                            <visible>Control.HasFocus(590)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>Control.HasFocus(590)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>Control.HasFocus(590)</visible>
+                        </control>
+                        <control type="image">
+                            <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>Control.HasFocus(590)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <texture colordiffuse="FF252830">tubi-white.png</texture>
+                            <visible>!Control.HasFocus(590)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture>$INFO[Window.Property(tubi.movies.fallback)]</texture>
+                            <visible>!Control.HasFocus(590)</visible>
+                        </control>
+                        <control type="image">
+                            <left>4</left><top>4</top><width>256</width><height>384</height>
+                            <aspectratio>keep</aspectratio>
+                            <texture background="true">$INFO[ListItem.Art(poster)]</texture>
+                            <visible>!Control.HasFocus(590)</visible>
                         </control>
                     </focusedlayout>
                 </control>

@@ -67,12 +67,16 @@ EPG_LOOKAHEAD = 2
 # channel switch is not worth losing to that, so the live calls try again
 # when the connection fails. Anything Tubi itself answers is final.
 LIVE_ATTEMPTS = 3
+# The same goes for the poster rows, where a lost call would cost a whole page.
+ROW_ATTEMPTS = 3
 
 APP_ID = 'tubitv'
 PLATFORM = 'web'
 TIMEOUT = 30
 
 PAGE_SIZE = 50
+# Most categories end at 200 titles, and Tubi hands those out in one page.
+ROW_TITLES = 200
 # Tubi pages a series one season at a time, in blocks of this many episodes.
 SEASON_PAGE_SIZE = 20
 # The home screen comes in two calls: the first seven rows, then every row
@@ -201,7 +205,7 @@ class TubiApi(object):
                         [('is_kids_mode', self.kidsMode)])
         return data.get('containers') or []
 
-    def container(self, containerId, cursor=0, extraImages=(), contentMode=None):
+    def container(self, containerId, cursor=0, extraImages=(), contentMode=None, size=PAGE_SIZE):
         """One page of a category.
 
         Returns the contents in the order the container lists them, plus the
@@ -209,14 +213,14 @@ class TubiApi(object):
         extraImages asks for further image kinds on top of IMAGES;
         contentMode ('movie' or 'tv') keeps only films or series.
         """
-        params = [('contents_limit', PAGE_SIZE),
+        params = [('contents_limit', size),
                   ('cursor', cursor),
                   ('include_channels', 'true'),
                   ('include_sponsorships', 'true'),
                   ('is_kids_mode', self.kidsMode)] + IMAGES + list(extraImages)
         if contentMode:
             params.append(('content_mode', contentMode))
-        data = self.get(''.join([BROWSE_API, '/api/v7/containers/', containerId]), params)
+        data = self.get(''.join([BROWSE_API, '/api/v7/containers/', containerId]), params, ROW_ATTEMPTS)
         container = data.get('container') or {}
         contents = data.get('contents') or {}
         children = container.get('children') or []
@@ -224,7 +228,7 @@ class TubiApi(object):
         # The container hands back the offset to ask for next. A short page
         # means the category is exhausted.
         nextCursor = container.get('cursor')
-        if len(children) < PAGE_SIZE or nextCursor in (None, cursor):
+        if len(children) < size or nextCursor in (None, cursor):
             nextCursor = None
         return items, nextCursor
 
@@ -233,8 +237,9 @@ class TubiApi(object):
 
         Returns (rows, next group cursor). Each row is a container in the
         same shape the category endpoint answers with, so opening one goes
-        back through container(). contentMode 'movie' or 'tv' gives Tubi's
-        Movies or TV Shows page instead.
+        back through container(); its first titles come along as 'titles'.
+        contentMode 'movie' or 'tv' gives Tubi's Movies or TV Shows page
+        instead.
         """
         params = [('include_channels', 'true'),
                   ('contents_limit', 10),
@@ -247,8 +252,11 @@ class TubiApi(object):
                   ('is_kids_mode', self.kidsMode)] + IMAGES
         if contentMode:
             params.append(('content_mode', contentMode))
-        data = self.get(''.join([BROWSE_API, '/api/v8/homescreen']), params)
+        data = self.get(''.join([BROWSE_API, '/api/v8/homescreen']), params, ROW_ATTEMPTS)
         rows = [c for c in data.get('containers') or [] if c.get('children')]
+        contents = data.get('contents') or {}
+        for row in rows:
+            row['titles'] = [contents[key] for key in row['children'] if key in contents]
         return rows, data.get('group_cursor')
 
     def homescreenAll(self, contentMode=None):

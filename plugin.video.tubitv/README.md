@@ -52,9 +52,11 @@ navigation bar — Home, Movies, TV Shows, Live TV, Search — sits on every pag
 Back returns to the page before; Back on Home leaves the add-on.
 
 - **Home**: two featured titles at a time that change every few seconds, Most
-  Popular, and three more rows from Tubi's home screen.
+  Popular, and every row of films and series from Tubi's home screen, with
+  an account also Continue Watching.
 - **Movies** and **TV Shows**: Tubi's own Movies and TV Shows pages as rows of
-  posters, in Tubi's order.
+  posters, in Tubi's order. A row opens with its first titles and loads the
+  rest of its category when you reach it.
 - **Series**: the seasons on the left, the episodes of the chosen season on
   the right.
 - **Search**: type a title; films and series appear as a grid of posters.
@@ -103,11 +105,12 @@ no Trakt account and does not talk to Trakt itself.
 
 ## Known limitations
 
-- Rows show the first page of each Tubi row (up to 50 titles), and Search
-  shows up to 120 results. There is no "show more" yet; Search finds titles
-  beyond those.
-- Home has no Continue Watching or My List row, and My List has no page of
-  its own. Titles are added to and removed from My List in the context menu.
+- Tubi itself ends most categories at 200 titles, and Search shows up to 120
+  results; Search finds titles beyond those.
+- Continue Watching on Home is read when Home opens and does not follow what
+  you watch meanwhile.
+- My List has no page of its own. Titles are added to and removed from it in
+  the context menu.
 - The interface uses the active skin's fonts. Under skins other than the one
   it was designed with, text sizes differ slightly; under Estuary the series
   title appears in a smaller font.

@@ -10,6 +10,7 @@ import xbmcgui
 from resources.lib import context
 from resources.lib import live
 from resources.lib import movies
+from resources.lib import rows
 from resources.lib import search
 from resources.lib import series
 from resources.lib import tvshows
@@ -22,10 +23,8 @@ TVSHOWS = 303
 LIVE = 304
 SEARCH = 305
 ROOT = 'plugin://plugin.video.tubitv/'
-# Rows 2-4 below Most Popular: the next poster rows of Tubi's own home, in
-# its order. Only these container types hold plain films and series.
-MORE_ROWS = (110, 120, 130)
-POSTER_ROW_TYPES = ('regular', 'genesis')
+# The rows below Most Popular: every poster row of Tubi's own home, in its order.
+MORE_ROWS = tuple(range(110, 610, 10))
 
 
 class TubiHome(xbmcgui.WindowXML):
@@ -35,6 +34,7 @@ class TubiHome(xbmcgui.WindowXML):
         self.row = None
         self.items = []
         self.rowItems = {}
+        self.rows = rows.Rows(self, 'TUBI-UI', 'tubi.row', MORE_ROWS)
         self.folder = None
         self.leave = False
         self.moviesRequested = False
@@ -75,13 +75,10 @@ class TubiHome(xbmcgui.WindowXML):
         threading.Thread(target=self.loadRow, daemon=True).start()
 
     def loadRow(self):
-        items = []
+        items, known, cursor = [], set(), None
         try:
-            contents, _ = self.addon.api.container(self.row.get('id') or self.row['slug'])
-            for content in contents:
-                if self.closed:
-                    return
-                context.addContent(self.addon, content, items)
+            contents, cursor = self.addon.api.container(self.row.get('id') or self.row['slug'])
+            items = self.rows.build(contents, known)
             status = '' if items else (self.addon.localLang(30073) or
                                        'No titles available. Press Back to return.')
         except Exception as err:
@@ -94,6 +91,8 @@ class TubiHome(xbmcgui.WindowXML):
             if self.closed:
                 return
             self.items = items
+            self.rows.register(100, self.row.get('id') or self.row.get('slug'), items, known,
+                               more=cursor is not None)
             self.getControl(100).addItems([item for _, item, _ in items])
             if items:
                 self.setFocusId(100)
@@ -104,42 +103,17 @@ class TubiHome(xbmcgui.WindowXML):
         self.loadMoreRows()
 
     def loadMoreRows(self):
-        # One home request for the order, then each row as it arrives; a row
-        # that fails or holds nothing usable leaves its slot to the next one.
+        # The first row again in Tubi's order would only repeat row 100.
         try:
-            rows, _ = self.addon.api.homescreen()
+            self.rows.load(skip=('featured', self.row.get('id') or self.row.get('slug')))
         except Exception as err:
             self.addon.note('TUBI-UI home rows failed: ' + type(err).__name__, xbmc.LOGERROR)
-            return
-        slots = list(MORE_ROWS)
-        skip = ('featured', self.row.get('id') or self.row.get('slug'))
-        for row in rows:
-            rowId = row.get('id') or row.get('slug')
-            if not slots or self.closed:
-                return
-            if rowId in skip or row.get('type') not in POSTER_ROW_TYPES:
-                continue
-            items = []
-            try:
-                contents, _ = self.addon.api.container(rowId)
-                for content in contents:
-                    if self.closed:
-                        return
-                    # Films and series with a poster; anything else would not open.
-                    if content.get('type') in ('v', 's') and content.get('posterarts'):
-                        context.addContent(self.addon, content, items)
-            except Exception as err:
-                self.addon.note('TUBI-UI row %s failed: %s' % (rowId, type(err).__name__), xbmc.LOGERROR)
-            if not items:
-                continue
-            with self.lock:
-                if self.closed:
-                    return
-                slot = slots.pop(0)
-                self.rowItems[slot] = items
-                self.getControl(slot).addItems([item for _, item, _ in items])
-                self.setProperty('tubi.row%d' % slot, row.get('title') or '')
-                self.addon.note('TUBI-UI row %d: %s (%s), %d items' % (slot, rowId, row.get('type'), len(items)))
+        self.addon.note('TUBI-UI %d more rows' % (len(self.rowItems) - 1))
+        try:
+            focus = self.getFocusId()
+        except RuntimeError:
+            focus = 0
+        self.rows.focus(focus if focus in self.rowItems else 100)
 
     def loadFeatured(self):
         # One request per window; a failure leaves the cards empty, not the row.
@@ -285,9 +259,15 @@ class TubiHome(xbmcgui.WindowXML):
                 if (focus, action.getId()) in ((201, 1), (202, 2)):
                     self.manualFeatured(-1 if focus == 201 else 1)
             self.focusMoved = False
+        if action.getId() in (1, 2) and self.rows.pending:
+            try:
+                self.rows.moved(self.getFocusId())
+            except RuntimeError:
+                pass
 
     def onFocus(self, controlId):
         self.focusMoved = True
+        self.rows.focus(controlId)
 
     def manualFeatured(self, direction):
         # One item per press, no wrap; automatic steps continue this way.

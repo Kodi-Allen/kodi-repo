@@ -7,10 +7,10 @@ import xbmc
 import xbmcgui
 
 from resources.lib import context
+from resources.lib import rows
 from resources.lib import search
-from resources.lib.tubi_api import HOME_GROUP_ALL
 
-ROW_CONTROLS = tuple(range(100, 350, 10))
+ROW_CONTROLS = tuple(range(100, 600, 10))
 MOVIE = 'v'
 
 
@@ -19,6 +19,7 @@ class TubiMovies(xbmcgui.WindowXML):
         super(TubiMovies, self).__init__(*args, **kwargs)
         self.addon = None
         self.rowItems = {}
+        self.rows = rows.Rows(self, 'TUBI-MOVIES', 'tubi.movies.row', ROW_CONTROLS, 'movie', (MOVIE,))
         self.navbar = None
         self.relatedRequested = None
         self.closed = False
@@ -36,80 +37,33 @@ class TubiMovies(xbmcgui.WindowXML):
         self.setProperty('tubi.movies.fallback', self.addon.addonIcon)
         self.setProperty('tubi.movies.status', self.addon.localLang(30072) or 'Loading…')
         self.addon.note('TUBI-MOVIES window visible')
-        # Keep the navbar responsive while one worker loads rows in server
-        # order. No fan-out: the API route is already the slow part.
+        # Keep the navbar responsive while one worker loads the rows. No
+        # fan-out: the API route is already the slow part.
         threading.Thread(target=self.loadRows, daemon=True).start()
 
     def loadRows(self):
         try:
-            rows, cursor = self.addon.api.homescreen(contentMode='movie')
+            complete = self.rows.load()
         except Exception as err:
             self.failed('homescreen', err)
             return
-
-        used = self.loadGroup(rows, 0)
-        if self.closed:
-            return
-        self.addon.note('TUBI-MOVIES initial %d rows in %.2f s' % (
-            used, time.monotonic() - self.startedAt))
-
-        more = []
-        if cursor:
-            try:
-                more, _ = self.addon.api.homescreen(cursor, HOME_GROUP_ALL, 'movie')
-            except Exception as err:
-                self.failed('remaining rows', err, keep=True)
-                return
-        total = min(len(ROW_CONTROLS), len(rows) + len(more))
-        used = self.loadGroup(more, used, total)
         with self.lock:
             if self.closed:
                 return
-            self.setProperty('tubi.movies.status', '%d movie categories' % used)
-        self.addon.note('TUBI-MOVIES complete %d rows in %.2f s' % (
-            used, time.monotonic() - self.startedAt))
+            self.setProperty('tubi.movies.status', '%d movie categories' % len(self.rowItems) if complete else
+                             'Some categories could not be loaded.')
+        self.addon.note('TUBI-MOVIES %d rows in %.2f s' % (
+            len(self.rowItems), time.monotonic() - self.startedAt))
+        # The first row in full before the focus gets there from the navbar.
+        self.rows.focus(ROW_CONTROLS[0])
 
-    def loadGroup(self, rows, used, total=None):
-        for row in rows:
-            if self.closed or used >= len(ROW_CONTROLS):
-                return used
-            rowId = row.get('id') or row.get('slug')
-            items = []
-            try:
-                contents, _ = self.addon.api.container(rowId, contentMode='movie')
-                for content in contents:
-                    if self.closed:
-                        return used
-                    if content.get('type') == MOVIE and content.get('posterarts'):
-                        context.addContent(self.addon, content, items)
-            except Exception as err:
-                self.addon.note('TUBI-MOVIES row %s failed: %s' % (
-                    rowId, type(err).__name__), xbmc.LOGERROR)
-            if not items:
-                continue
-            controlId = ROW_CONTROLS[used]
-            with self.lock:
-                if self.closed:
-                    return used
-                self.rowItems[controlId] = items
-                self.getControl(controlId).addItems([item for _, item, _ in items])
-                self.setProperty('tubi.movies.row%d' % controlId, row.get('title') or '')
-                used += 1
-                suffix = str(total) if total else '…'
-                self.setProperty('tubi.movies.status', '%d / %s categories' % (used, suffix))
-            self.addon.note('TUBI-MOVIES row %d: %s, %d movies at %.2f s' % (
-                controlId, rowId, len(items), time.monotonic() - self.startedAt))
-        return used
-
-    def failed(self, stage, err, keep=False):
+    def failed(self, stage, err):
         self.addon.note('TUBI-MOVIES %s failed: %s' % (
             stage, type(err).__name__), xbmc.LOGERROR)
         with self.lock:
             if not self.closed:
-                self.setProperty(
-                    'tubi.movies.status',
-                    ('Some categories could not be loaded.' if keep else
-                     (self.addon.localLang(30074) or 'Could not load titles.')))
+                self.setProperty('tubi.movies.status',
+                                 self.addon.localLang(30074) or 'Could not load titles.')
 
     def onClick(self, controlId):
         if controlId in self.rowItems:
@@ -129,9 +83,17 @@ class TubiMovies(xbmcgui.WindowXML):
             self.navbar = controlId
             self.leave()
 
+    def onFocus(self, controlId):
+        self.rows.focus(controlId)
+
     def onAction(self, action):
         if action.getId() in (10, 92):  # Previous menu / back
             self.leave()
+        elif action.getId() in (1, 2) and self.rows.pending:  # Left / right
+            try:
+                self.rows.moved(self.getFocusId())
+            except RuntimeError:
+                pass
         elif action.getId() == context.CONTEXT_MENU:
             try:
                 focus = self.getFocusId()
