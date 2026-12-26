@@ -16,8 +16,9 @@ from resources.lib import search
 CAROUSEL_INTERVAL = 15.0
 FEATURED_INTERVAL = 10.0
 ROOT = catalog.ROOT
-# Rows 2-4 below the first: the next Samsung groups, in Samsung's order.
-MORE_ROWS = (110, 120, 130)
+# The rows below the first: all of Samsung's groups, in Samsung's order.
+MORE_ROWS = tuple(range(110, 420, 10))
+ROWS = (100,) + MORE_ROWS
 FEATURED = 10
 RETURN_HOME = 'stv.return.home'
 
@@ -28,6 +29,9 @@ class StvHome(xbmcgui.WindowXML):
         self.addon = None
         self.items = []
         self.rowItems = {}
+        # Tile images: slot -> their addresses, and the slots that show them.
+        self.stills = {}
+        self.lit = set(ROWS[:3])
         self.leave = False
         # The navbar page the home loop opens next.
         self.pageRequested = None
@@ -65,13 +69,13 @@ class StvHome(xbmcgui.WindowXML):
         threading.Thread(target=self.loadRow, daemon=True).start()
 
     def loadRow(self):
-        rows, featured = [], []
+        rows, featured, groups = [], [], []
         try:
             data = self.addon.data
             favourites = [c for c in self.addon.favourites() if c in data.channels]
             groups = [(self.addon.localLang(30402), favourites)] if favourites else []
             groups += [(group, [c for c, ch in data.channels.items() if ch['group'] == group]) for group in data.groups()]
-            for title, ids in groups[:1 + len(MORE_ROWS)]:
+            for title, ids in groups[:1]:
                 rows.append((title, [self.addon.channelItem(data.channels[c]) for c in ids]))
             # Featured: what the favourites, else each group's first channel, show now.
             picks = favourites or [ids[0] for _, ids in groups if ids]
@@ -94,6 +98,7 @@ class StvHome(xbmcgui.WindowXML):
             if self.closed:
                 return
             self.items = items
+            self.dimRow(100, items)
             self.getControl(100).addItems([item for _, item, _ in items])
             self.setProperty('stv.row', title)
             if items:
@@ -101,14 +106,47 @@ class StvHome(xbmcgui.WindowXML):
             self.nextAdvance = time.monotonic() + CAROUSEL_INTERVAL
             self.setProperty('stv.status', status)
             self.addon.note('STV-UI loaded %d channels' % len(items))
-            for slot, (rowTitle, rowItems) in zip(MORE_ROWS, rows[1:]):
-                self.rowItems[slot] = rowItems
-                self.getControl(slot).addItems([item for _, item, _ in rowItems])
-                self.setProperty('stv.row%d' % slot, rowTitle)
             self.featured = featured
             self.nextFeatured = time.monotonic() + FEATURED_INTERVAL
             self.addon.note('STV-UI featured loaded: %d items' % len(featured))
             self.showFeatured()
+        if not rows:
+            return
+        # Channels and guide are in memory by now; the other rows only take
+        # the time their list items need, one row after the other.
+        for slot, (rowTitle, ids) in zip(MORE_ROWS, groups[1:]):
+            rowItems = [self.addon.channelItem(data.channels[c]) for c in ids]
+            with self.lock:
+                if self.closed:
+                    return
+                self.rowItems[slot] = rowItems
+                self.dimRow(slot, rowItems)
+                self.getControl(slot).addItems([item for _, item, _ in rowItems])
+                self.setProperty('stv.row%d' % slot, rowTitle)
+        self.addon.note('STV-UI %d more rows' % len(self.rowItems))
+
+    def dimRow(self, slot, items):
+        """Remember a row's tile images; take them away unless it is on screen."""
+        self.stills[slot] = [item.getArt('landscape') for _, item, _ in items]
+        if slot not in self.lit:
+            for _, item, _ in items:
+                item.setArt({'landscape': ''})
+
+    def lightRows(self, controlId):
+        """Tile images for the rows on screen only.
+
+        Samsung's stills are full HD, 8 MB each once loaded, and Kodi loads
+        them for every row of the page, seen or not. All rows together take
+        more memory than a small device has.
+        """
+        at = ROWS.index(controlId) if controlId in ROWS else 0
+        with self.lock:
+            lit = set(ROWS[max(0, at - 2):at + 3])
+            changed, self.lit = lit ^ self.lit, lit
+            for slot in sorted(changed):
+                items = self.items if slot == 100 else self.rowItems.get(slot) or []
+                for (_, item, _), still in zip(items, self.stills.get(slot) or []):
+                    item.setArt({'landscape': still if slot in lit else ''})
 
     def showFeatured(self):
         titles = []
@@ -188,6 +226,7 @@ class StvHome(xbmcgui.WindowXML):
 
     def onFocus(self, controlId):
         self.focusMoved = True
+        self.lightRows(controlId)
 
     def manualFeatured(self, direction):
         # One item per press, no wrap; automatic steps continue this way.

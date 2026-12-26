@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.samsungtvplus.kodiallen" name="Samsung TV Plus" version="0.1.0" provider-name="Kodi Allen">
+<addon id="plugin.video.samsungtvplus.kodiallen" name="Samsung TV Plus" version="0.2.0" provider-name="Kodi Allen">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="script.module.requests" version="2.22.0"/>
@@ -42,6 +42,10 @@
 		<website>https://www.samsung.com/it/tvplus/</website>
 		<source>https://github.com/Kodi-Allen/kodi-repo/tree/main/plugin.video.samsungtvplus.kodiallen</source>
 		<news>
+0.2.0 - All channel groups on Home
+- Home shows a row for every Samsung group, not only the first four
+- Tile images are loaded only for the rows near the focus, which saves memory
+
 0.1.0 - First release
 - Samsung TV Plus Italy: Home, Live TV guide, favourites and search
 - Direct playback or through an Italian relay

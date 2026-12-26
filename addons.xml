@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <addons>
-  <addon id="plugin.video.joyn.kodiallen" name="Joyn" version="0.1.2" provider-name="Kodi Allen">
+  <addon id="plugin.video.joyn.kodiallen" name="Joyn" version="0.1.3" provider-name="Kodi Allen">
     <requires>
       <import addon="xbmc.python" version="3.0.0"/>
       <import addon="script.module.requests" version="2.22.0"/>
@@ -35,6 +35,11 @@
       <website>https://www.joyn.at/</website>
       <source>https://github.com/Kodi-Allen/kodi-repo/tree/main/plugin.video.joyn.kodiallen</source>
       <news>
+0.1.3 - Whole libraries, and Joyn+ on request
+- A channel's page lists its whole library from A to Z below Joyn's own rows
+- Joyn+ titles can be hidden: in the region menu on Home or in the settings
+- ORF titles are free and no longer marked Joyn+
+- One background image for all rows, which saves memory
 0.1.2 - The whole start page
 - Home shows every row of films and series of Joyn's start page, not only four
 - Channel libraries, themes and campaigns are on Home too and open their own page
@@ -102,7 +107,7 @@ ParkStream is an independently maintained fork of plugin.video.southpark_unoffic
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.samsungtvplus.kodiallen" name="Samsung TV Plus" version="0.1.0" provider-name="Kodi Allen">
+  <addon id="plugin.video.samsungtvplus.kodiallen" name="Samsung TV Plus" version="0.2.0" provider-name="Kodi Allen">
     <requires>
       <import addon="xbmc.python" version="3.0.0"/>
       <import addon="script.module.requests" version="2.22.0"/>
@@ -142,6 +147,9 @@ ParkStream is an independently maintained fork of plugin.video.southpark_unoffic
       <website>https://www.samsung.com/it/tvplus/</website>
       <source>https://github.com/Kodi-Allen/kodi-repo/tree/main/plugin.video.samsungtvplus.kodiallen</source>
       <news>
+0.2.0 - All channel groups on Home
+- Home shows a row for every Samsung group, not only the first four
+- Tile images are loaded only for the rows near the focus, which saves memory
 0.1.0 - First release
 - Samsung TV Plus Italy: Home, Live TV guide, favourites and search
 - Direct playback or through an Italian relay
@@ -156,7 +164,7 @@ ParkStream is an independently maintained fork of plugin.video.southpark_unoffic
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.tubitv" name="TubiTV" version="2026.10.13.1" provider-name="Lunatixz, Breezyslasher, Kodi Allen">
+  <addon id="plugin.video.tubitv" name="TubiTV" version="2026.12.26" provider-name="Lunatixz, Breezyslasher, Kodi Allen">
     <requires>
       <import addon="xbmc.python" version="3.0.0"/>
       <import addon="script.module.t1mlib" version="4.0.9"/>
@@ -187,6 +195,13 @@ ParkStream is an independently maintained fork of plugin.video.southpark_unoffic
       <website>https://tubitv.com/</website>
       <source>https://github.com/Kodi-Allen/kodi-repo/tree/main/plugin.video.tubitv</source>
       <news>
+2026.12.26 - Every row, whole categories
+- NEW: Home shows every row of films and series from Tubi's home screen, not
+  only four, and with an account Continue Watching.
+- NEW: Movies and TV Shows show all of Tubi's categories.
+- NEW: A row lists its whole category instead of the first 50 titles.
+- CHANGED: Rows appear at once with their first titles; the rest is loaded
+  when you get near them. Lost connections are tried again.
 2026.10.13.1 - Trakt compatibility
 - NEW: Films and episodes tell Kodi their title, year, series, season and
   episode, so Kodi's Trakt add-on can scrobble them. Live TV and trailers

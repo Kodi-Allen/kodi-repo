@@ -4,10 +4,12 @@ import json
 import os
 import shutil
 import tempfile
+import threading
 import time
 import unittest
 
 import kodistub  # noqa: F401  (installs the Kodi stubs)
+import xbmcgui
 
 from resources.lib import data, iptv
 
@@ -98,6 +100,73 @@ class IptvTest(unittest.TestCase):
         def broken():
             raise data.DataError('down')
         self.assertEqual(first['streams'], iptv.channels(broken, self.store)['streams'])
+
+
+class HomeRowsTest(unittest.TestCase):
+    """Home shows every Samsung group, however many there are."""
+
+    def load(self, groups, favourites=()):
+        from resources.lib import home
+        channels = {'C%d' % n: {'id': 'C%d' % n, 'name': 'C%d' % n, 'group': 'G%d' % n, 'logo': ''}
+                    for n in range(groups)}
+        region = type('Region', (), {'channels': channels, 'groups': lambda self: ['G%d' % n for n in range(groups)],
+                                     'nowNext': lambda self, channelId: (None, None)})()
+        window = home.StvHome.__new__(home.StvHome)
+        lists, properties = {}, {}
+
+        def item(channel):
+            made = xbmcgui.ListItem(channel['name'])
+            made.setArt({'landscape': 'https://img/' + channel['id']})
+            return made
+
+        class List(object):
+            def __init__(self, controlId):
+                self.controlId = controlId
+
+            def addItems(self, items):
+                lists.setdefault(self.controlId, []).extend(items)
+
+        window.addon = type('Addon', (), {
+            'data': region, 'favourites': lambda self: list(favourites), 'localLang': lambda self, n: 'L%d' % n,
+            'channelItem': lambda self, channel: ('url', self.item(channel), False), 'item': staticmethod(item), 'note': lambda self, *args: None})()
+        window.lock, window.closed, window.rowItems = threading.RLock(), False, {}
+        window.items, window.stills, window.lit, window.focusMoved = [], {}, set(home.ROWS[:3]), False
+        window.featuredIndex, window.featuredDirection = 0, 1
+        window.getControl, window.setFocusId = List, lambda controlId: None
+        window.setProperty = properties.__setitem__
+        window.loadRow()
+        self.window = window
+        return {slot: [i.getLabel() for i in items] for slot, items in lists.items()}, properties
+
+    def test_every_group_gets_a_row(self):
+        lists, properties = self.load(20, favourites=['C3'])
+        self.assertEqual(21, len(lists))
+        self.assertEqual(['C3'], lists[100])
+        self.assertEqual('L30402', properties['stv.row'])
+        self.assertEqual(['C0'], lists[110])
+        self.assertEqual('G19', properties['stv.row300'])
+
+    def test_only_rows_on_screen_hold_tile_images(self):
+        self.load(20)
+
+        def lit():
+            rows = {**self.window.rowItems, 100: self.window.items}
+            return [slot for slot in sorted(rows) if rows[slot][0][1].getArt('landscape')]
+        self.assertEqual([100, 110, 120], lit())
+        self.window.onFocus(200)
+        self.assertEqual([180, 190, 200, 210, 220], lit())
+        self.assertEqual('https://img/C10', self.window.rowItems[200][0][1].getArt('landscape'))
+        self.window.onFocus(290)
+        self.assertEqual([270, 280, 290], lit())
+        self.window.onFocus(301)
+        self.assertEqual([100, 110, 120], lit())
+
+    def test_the_skin_has_a_list_for_every_row(self):
+        from resources.lib import home
+        with open(os.path.join(kodistub.ADDON_ROOT, 'resources/skins/Default/1080i/StvHome.xml')) as handle:
+            skin = handle.read()
+        for slot in (100,) + home.MORE_ROWS:
+            self.assertEqual(1, skin.count('<control type="list" id="%d">' % slot))
 
 
 if __name__ == '__main__':

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.joyn.kodiallen" name="Joyn" version="0.1.2" provider-name="Kodi Allen">
+<addon id="plugin.video.joyn.kodiallen" name="Joyn" version="0.1.3" provider-name="Kodi Allen">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="script.module.requests" version="2.22.0"/>
@@ -36,6 +36,12 @@
 		<website>https://www.joyn.at/</website>
 		<source>https://github.com/Kodi-Allen/kodi-repo/tree/main/plugin.video.joyn.kodiallen</source>
 		<news>
+0.1.3 - Whole libraries, and Joyn+ on request
+- A channel's page lists its whole library from A to Z below Joyn's own rows
+- Joyn+ titles can be hidden: in the region menu on Home or in the settings
+- ORF titles are free and no longer marked Joyn+
+- One background image for all rows, which saves memory
+
 0.1.2 - The whole start page
 - Home shows every row of films and series of Joyn's start page, not only four
 - Channel libraries, themes and campaigns are on Home too and open their own page

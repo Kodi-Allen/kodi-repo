@@ -36,6 +36,14 @@ msgctxt "#30078"
 msgid "Highlights"
 msgstr "Highlights"
 
+msgctxt "#30079"
+msgid "Hide Joyn+ titles"
+msgstr "Joyn+ Inhalte ausblenden"
+
+msgctxt "#30080"
+msgid "Show Joyn+ titles"
+msgstr "Joyn+ Inhalte anzeigen"
+
 msgctxt "#30201"
 msgid "Austria"
 msgstr "Österreich"

@@ -356,6 +356,8 @@ def showLive(addon, idle=None):
     def load():
         streams = addon.api.live()
         channels = lineup.channels(streams)
+        if addon.hidePlus:
+            channels = dict((key, channel) for key, channel in channels.items() if not channel['plus'])
         return lineup.categories(channels, addon.localLang), channels, lineup.programmes(streams)
 
     loaded = coverLoad(addon, load, 'JOYN-LIVE')

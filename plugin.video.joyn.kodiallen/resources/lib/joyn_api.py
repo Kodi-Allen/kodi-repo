@@ -22,6 +22,7 @@ import base64
 import hashlib
 import json
 import os
+import threading
 import time
 import urllib.parse
 import uuid
@@ -75,7 +76,8 @@ PLAYLIST_BODY = json.dumps({
 LIVE, VOD = 'LIVE', 'VOD'
 SEASON_PAGE = 32          # the most Season returns per request
 LIBRARY_PAGE = 32         # titles per request of a channel's library
-LIBRARY_MAX = 192         # titles shown of a channel's library at most
+LIBRARY_THREADS = 4       # requests at once while a library loads
+LIBRARY_MAX = 4000        # stops a library that never ends; the largest has 661
 TIMEOUT = 20
 # Anonymous tokens last 24 h; renew a little before that.
 TOKEN_MARGIN = 600
@@ -350,11 +352,9 @@ class JoynApi(object):
         """
         if path.startswith('/collections/'):
             return list((self.query('collection', {'path': path}).get('page') or {}).get('blocks') or [])
-        channel = path.startswith(('/mediatheken/', '/channels/'))
-        page = {} if channel else self.query('landing', {'path': path}).get('page') or {}
+        page = {} if path.startswith(('/mediatheken/', '/channels/')) else self.query('landing', {'path': path}).get('page') or {}
         if not page.get('blocks'):
             # Some libraries (/puls24) have a path like any landing page.
-            channel = True
             page = self.query('channel', {'path': path}).get('page') or {}
         blocks = list(page.get('blocks') or [])
         lazy = [block.get('id') for block in page.get('lazyBlocks') or [] if block.get('id')]
@@ -362,22 +362,39 @@ class JoynApi(object):
             loaded = dict((block.get('id'), block) for block in
                           self.query('blocks', {'ids': lazy}).get('blocks') or [])
             blocks.extend(loaded[blockId] for blockId in lazy if blockId in loaded)
-        if channel:
-            # A library's grid arrives without its titles.
-            for block in blocks:
-                if block.get('__typename') == 'Grid' and not block.get('assets'):
-                    block['assets'] = self.library(path)
         return blocks
 
     def library(self, path):
-        """A channel's titles from its library, page by page up to a limit."""
-        assets = []
+        """Every title of a channel's library; empty for any other page.
+
+        Joyn hands out 32 at a time and never says how many there are, so
+        four requests run at once until one comes back short.
+        """
+        assets, step = [], LIBRARY_PAGE
         while len(assets) < LIBRARY_MAX:
-            batch = (self.query('library', {'path': path, 'first': LIBRARY_PAGE, 'offset': len(assets)})
-                     .get('page') or {}).get('assets') or []
-            assets.extend(batch)
-            if len(batch) < LIBRARY_PAGE:
-                break
+            batches, errors = {}, []
+
+            def fetch(offset):
+                try:
+                    page = self.query('library', {'path': path, 'first': step, 'offset': offset}).get('page') or {}
+                    batches[offset] = page.get('assets') or []
+                except Exception as err:
+                    errors.append(err)
+
+            # The first request alone tells whether there is a library at all.
+            count = LIBRARY_THREADS if assets else 1
+            offsets = [len(assets) + step * index for index in range(count)]
+            workers = [threading.Thread(target=fetch, args=(offset,), daemon=True) for offset in offsets]
+            for worker in workers:
+                worker.start()
+            for worker in workers:
+                worker.join()
+            if errors:
+                raise errors[0]
+            for offset in offsets:
+                assets.extend(batches[offset])
+                if len(batches[offset]) < step:
+                    return assets
         return assets
 
     def series(self, path):

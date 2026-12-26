@@ -57,8 +57,23 @@ class JoynPage(xbmcgui.WindowXML):
     def loadRows(self, path, heading):
         # A page opened from a tile already carries the tile's name on top.
         heroTitle = (self.addon.localLang(30078) or 'Highlights') if self.landing else heading
+        used = 0
         try:
-            rows = self.addon.rows(self.addon.page(path), heroTitle=heroTitle)
+            for row in self.addon.eachRow(self.addon.page(path), heroTitle=heroTitle):
+                if not self.addRow(used, row, heroTitle):
+                    break
+                used += 1
+            self.addon.note('JOYN-PAGE %s: %d rows in %.2f s' % (path, used, time.monotonic() - self.startedAt))
+            if self.landing and not path.startswith('/collections/'):
+                # A channel's library follows; the rows above are usable meanwhile.
+                count = 0
+                for row in self.addon.libraryRows(path, len(ROW_CONTROLS) - used):
+                    if not self.addRow(used, row, heroTitle):
+                        break
+                    used += 1
+                    count += len(row[2])
+                self.addon.note('JOYN-PAGE %s: library of %d in %.2f s' % (
+                    path, count, time.monotonic() - self.startedAt))
         except Exception as err:
             # API exception messages may contain URLs; log only the type.
             self.addon.note('JOYN-PAGE %s failed: %s' % (path, type(err).__name__), xbmc.LOGERROR)
@@ -66,26 +81,25 @@ class JoynPage(xbmcgui.WindowXML):
                 if not self.closed:
                     self.setProperty('joyn.page.status', self.addon.localLang(30074) or 'Could not load titles.')
             return
-        used = 0
-        for title, _, items in rows:
-            if self.closed or used >= len(ROW_CONTROLS):
-                break
-            controlId = ROW_CONTROLS[used]
-            with self.lock:
-                if self.closed:
-                    return
-                self.rowItems[controlId] = items
-                self.getControl(controlId).addItems([item for _, item, _ in items])
-                self.setProperty('joyn.page.row%d' % controlId, title or heroTitle)
-                used += 1
-                if self.landing and used == 1:
-                    self.setFocusId(controlId)
         with self.lock:
             if self.closed:
                 return
             self.setProperty('joyn.page.status', (self.addon.localLang(30076) % used) if used else
                              (self.addon.localLang(30073) or 'No titles available.'))
-        self.addon.note('JOYN-PAGE %s: %d rows in %.2f s' % (path, used, time.monotonic() - self.startedAt))
+
+    def addRow(self, used, row, fallback):
+        """Show a row in the next free slot; False once there is none."""
+        title, _, items = row
+        with self.lock:
+            if self.closed or used >= len(ROW_CONTROLS):
+                return False
+            controlId = ROW_CONTROLS[used]
+            self.rowItems[controlId] = items
+            self.getControl(controlId).addItems([item for _, item, _ in items])
+            self.setProperty('joyn.page.row%d' % controlId, title or fallback)
+            if self.landing and not used:
+                self.setFocusId(controlId)
+            return True
 
     def onClick(self, controlId):
         if controlId in self.rowItems:

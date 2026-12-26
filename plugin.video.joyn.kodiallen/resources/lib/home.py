@@ -202,16 +202,26 @@ class JoynHome(xbmcgui.WindowXML):
             context.play(url, item)
 
     def chooseRegion(self):
-        """Pick AT, DE or CH; Home reopens in the chosen region's catalogue."""
+        """Pick AT, DE or CH, or show and hide Joyn+; Home reopens accordingly."""
         names = [self.addon.localLang(regions.REGIONS[region]['name']) for region in regions.ORDER]
+        names.append(self.addon.localLang(30080 if self.addon.hidePlus else 30079))
         choice = xbmcgui.Dialog().select(self.addon.localLang(30217), names,
                                          preselect=regions.ORDER.index(self.addon.region))
-        if choice < 0 or regions.ORDER[choice] == self.addon.region:
+        if choice < 0:
             return
-        self.addon.addon.setSetting(regions.CURRENT, regions.ORDER[choice])
-        self.addon.note('JOYN-UI region %s -> %s' % (self.addon.region, regions.ORDER[choice]))
+        region = self.addon.region
+        if choice == len(regions.ORDER):
+            hide = not self.addon.hidePlus
+            self.addon.addon.setSetting(catalog.HIDE_PLUS, 'true' if hide else 'false')
+            self.addon.note('JOYN-UI Joyn+ titles %s' % ('hidden' if hide else 'shown'))
+        elif regions.ORDER[choice] == region:
+            return
+        else:
+            region = regions.ORDER[choice]
+            self.addon.addon.setSetting(regions.CURRENT, region)
+            self.addon.note('JOYN-UI region %s -> %s' % (self.addon.region, region))
         with self.lock:
-            self.switchTo = regions.ORDER[choice]
+            self.switchTo = region
             self.closed = True
             self.close()
 

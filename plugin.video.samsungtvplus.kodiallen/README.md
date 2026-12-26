@@ -10,7 +10,7 @@ decide which channels play where; the add-on shows what they serve.
 ## Features
 
 - **Home** with two featured cards showing what is on now, and channel rows
-  by Samsung's own groups (Film, Serie TV, Sport, News, …)
+  for all of Samsung's own groups (Film, Serie TV, Sport, News, …)
 - **Live TV guide**: channel logos, now and next, a half-hour timeline, the
   current time and programme progress; categories are All channels, your
   Favourites and Samsung's groups

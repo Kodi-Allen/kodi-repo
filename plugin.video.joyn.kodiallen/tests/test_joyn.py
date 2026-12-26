@@ -258,13 +258,39 @@ class PageTest(unittest.TestCase):
         blocks, asked = self.page('/puls24', {'landing': {'page': {}}, 'channel': {'page': {'blocks': [{'id': 1}]}}})
         self.assertEqual((1, ['landing', 'channel']), (len(blocks), asked))
 
-    def test_a_library_grid_is_filled_page_by_page(self):
-        titles = [{'id': n} for n in range(40)]
-        blocks, asked = self.page('/mediatheken/x', {
-            'channel': {'page': {'blocks': [{'__typename': 'Grid', 'id': 'g'}]}},
-            'library': lambda v: {'page': {'assets': titles[v['offset']:v['offset'] + v['first']]}}})
-        self.assertEqual(titles, blocks[0]['assets'])
-        self.assertEqual(['channel', 'library', 'library'], asked)
+    def test_a_library_is_read_to_its_end(self):
+        for size in (0, 5, 32, 40, 160, 661):
+            titles = [{'id': n} for n in range(size)]
+            api = joyn_api.JoynApi.__new__(joyn_api.JoynApi)
+            api.query = lambda name, v: {'page': {'assets': titles[v['offset']:v['offset'] + v['first']]}}
+            self.assertEqual(titles, api.library('/mediatheken/x'))
+
+
+class PlusTest(unittest.TestCase):
+    def test_free_licences_are_not_joyn_plus(self):
+        for licences, markings, plus in ((['AVOD'], [], False), (['FVOD'], [], False), ([], [], False),
+                                         (['SVOD'], [], True), (['AVOD'], ['PLUS'], True), (['SVOD', 'FVOD'], [], False)):
+            self.assertEqual(plus, catalog.isPlus({'licenseTypes': licences, 'markings': markings}))
+
+    def test_hidden_joyn_plus_titles_leave_rows_and_cards(self):
+        addon = catalog.JoynAddon('at')
+        lane = FeaturedTest.lane('StandardLane', 'Free', 'Paid')
+        lane['assets'][1]['licenseTypes'] = ['SVOD']
+        for hide, count in ((False, 2), (True, 1)):
+            addon.hidePlus = hide
+            self.assertEqual(count, len(addon.rows([lane])[0][2]))
+            self.assertEqual(count, len(addon.featured([lane])))
+
+    def test_the_library_is_sorted_and_named_by_letter(self):
+        addon = catalog.JoynAddon('at')
+        titles = ['Zorro', '"Anna"', 'Österreich', '13'] + ['M%02d' % n for n in range(60)]
+        addon.cached = lambda kind, path, load: FeaturedTest.lane('x', *titles)['assets']
+        rows = list(addon.libraryRows('/x', 20))
+        self.assertEqual(['0–9 – M', 'M – Z'], [title.split(': ')[1] for title, _, _ in rows])
+        order = [item[1].getLabel() for _, _, items in rows for item in items]
+        self.assertEqual(['13', '"Anna"', 'M00'], order[:3])
+        self.assertEqual(['Österreich', 'Zorro'], order[-2:])
+        self.assertEqual(1, len(list(addon.libraryRows('/x', 1))))
 
 
 class FakeApi(object):

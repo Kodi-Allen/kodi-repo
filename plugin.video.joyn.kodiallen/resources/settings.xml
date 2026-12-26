@@ -3,6 +3,7 @@
     <category label="30500">
         <setting id="region" type="text" default="at" visible="false" />
         <setting type="action" label="30217" action="RunPlugin(plugin://plugin.video.joyn.kodiallen/?mode=region)" />
+        <setting id="hide_plus" type="bool" label="30079" default="false" />
     </category>
     <category label="30201">
         <setting id="at.route_mode" type="select" label="30501" default="0" lvalues="30502|30503" />

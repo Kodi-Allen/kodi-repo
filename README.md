@@ -36,9 +36,9 @@ Versions below match the repository's published add-on feeds.
 
 | Add-on | What it does | Version | Kodi category |
 |---|---|---|---|
-| **[TubiTV](plugin.video.tubitv/README.md)** | Browse free, ad-supported films, series and live channels, with its own interface, library export and optional account features. | `2026.10.13.1` | Video add-ons |
-| **[Joyn](plugin.video.joyn.kodiallen/README.md)** | Joyn Austria, Germany and Switzerland: live TV guide, series, films and shows in its own interface, with a region selector and optional sign-in. | `0.1.2` | Video add-ons |
-| **[Samsung TV Plus](plugin.video.samsungtvplus.kodiallen/README.md)** | The free Samsung TV Plus channels for Italy: live TV guide with now and next, channel rows, favourites and search in its own interface. | `0.1.0` | Video add-ons |
+| **[TubiTV](plugin.video.tubitv/README.md)** | Browse free, ad-supported films, series and live channels, with its own interface, library export and optional account features. | `2026.12.26` | Video add-ons |
+| **[Joyn](plugin.video.joyn.kodiallen/README.md)** | Joyn Austria, Germany and Switzerland: live TV guide, series, films and shows in its own interface, with a region selector and optional sign-in. | `0.1.3` | Video add-ons |
+| **[Samsung TV Plus](plugin.video.samsungtvplus.kodiallen/README.md)** | The free Samsung TV Plus channels for Italy: live TV guide with now and next, channel rows, favourites and search in its own interface. | `0.2.0` | Video add-ons |
 | **[ParkStream](docs/parkstream/README.md)** | Browse South Park seasons and episodes from the official regional websites, with artwork, descriptions and a random episode option. | `1.0.2+matrix.1` | Video add-ons |
 | **[MPLS STRM Player](plugin.video.mpls.strm.player)** | Play Blu-ray/UHD MPLS playlists from `.strm` files and create STRM files using thediscdb.com. | `4.1.0` | Video add-ons |
 | **[VPN Proxy](service.vpnproxy.kodiallen/README.md)** | Send single video add-ons through your own HTTP or SOCKS5 proxy, for example a gluetun VPN container. Everything else keeps the normal connection. | `0.1.0` | Program add-ons |

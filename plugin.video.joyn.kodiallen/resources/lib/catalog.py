@@ -10,6 +10,7 @@ import json
 import os
 import re
 import time
+import unicodedata
 import urllib.parse
 
 import xbmc
@@ -34,12 +35,14 @@ POSTER_KINDS = (MOVIE, SERIES)
 POSTER = 'nextgen-web-heroportrait-243x365'
 BACKDROP = 'nextgen-web-primarycut-1920x1080'
 STILL = 'nextgen-web-livestill-503x283'
+FREE = frozenset(('AVOD', 'FVOD'))
 HERO = 'HeroLane'         # Joyn's hero row: the titles a page leads with
 FEATURED = 10             # titles the start page's two cards go through
 # What a row of the start page holds: posters, or tiles that open a page.
 POSTERS, SQUARE, BANNER = 'poster', 'square', 'banner'
 TILE_LANES = {'ChannelLane': SQUARE, 'CollectionLane': SQUARE, 'BigTeaserLane': BANNER}
 GRID_ROW = 32             # titles per row when a page lists them all in one grid
+HIDE_PLUS = 'hide_plus'    # the setting that leaves Joyn+ titles out
 PAGE_TTL = 600            # a landing page is re-read after ten minutes
 PROPERTY = 'joyn.asset'   # what a list item's page needs to open it again
 
@@ -52,9 +55,27 @@ def profiled(url, profile):
 
 
 def isPlus(asset):
-    """Joyn+ only: marked so, or licensed for subscribers and nobody else."""
+    """Joyn+ only: marked so, or licensed for subscribers and nobody else.
+
+    AVOD is free with advertising, FVOD free without it (ORF's titles).
+    """
     licences = asset.get('licenseTypes') or []
-    return 'PLUS' in (asset.get('markings') or []) or (bool(licences) and 'AVOD' not in licences)
+    return 'PLUS' in (asset.get('markings') or []) or (bool(licences) and not FREE.intersection(licences))
+
+
+def sortKey(title):
+    """Titles in the order a reader looks them up: case, accents and quotes aside."""
+    plain = unicodedata.normalize('NFKD', title.replace('ß', 'ss')).casefold()
+    return re.sub(r'^\W+', '', ''.join(char for char in plain if not unicodedata.combining(char)))
+
+
+def shorten(title, length=16):
+    return title if len(title) <= length else title[:length - 1].rstrip() + '…'
+
+
+def initial(title):
+    first = sortKey(title)[:1].upper()
+    return first if first.isalpha() else '0–9'
 
 
 _FALLBACK = {}
@@ -89,6 +110,8 @@ class JoynAddon(object):
         self.addonFanart = os.path.join(images, 'fanart.jpg')
         self.region = region if regions.valid(region) else regions.current(self.addon)
         self.regionName = self.localLang(regions.REGIONS[self.region]['name'])
+        # The viewer's choice to see only what plays without a subscription.
+        self.hidePlus = self.addon.getSetting(HIDE_PLUS) == 'true'
         self.router = routing.MediaRouter(self.addon, prefix=self.region)
         self.api = JoynApi(self.region, self.profile,
                            routing.request_kwargs(self.addon, self.region), log=self.debug)
@@ -120,7 +143,10 @@ class JoynAddon(object):
         Plugin calls are separate processes; without the cache, opening a
         row as a folder would fetch its whole page again.
         """
-        name = 'page-%s.json' % hashlib.sha1(path.encode('utf-8')).hexdigest()[:16]
+        return self.cached('page', path, self.api.page)
+
+    def cached(self, kind, path, load):
+        name = '%s-%s.json' % (kind, hashlib.sha1(path.encode('utf-8')).hexdigest()[:16])
         cache = regions.folder(self.profile, self.region, 'cache')
         if not os.path.isdir(cache):
             os.makedirs(cache)
@@ -131,7 +157,7 @@ class JoynAddon(object):
                     return json.load(handle)
         except (IOError, OSError, ValueError):
             pass
-        blocks = self.api.page(path)
+        blocks = load(path)
         try:
             with open(cached + '.tmp', 'w') as handle:
                 json.dump(blocks, handle)
@@ -228,6 +254,8 @@ class JoynAddon(object):
             return None
         if info['kind'] != EPISODE and not info['poster']:
             return None
+        if self.hidePlus and info['plus']:
+            return None
         items.append(self.listItem(info))
         return info
 
@@ -260,6 +288,31 @@ class JoynAddon(object):
                 part = items[start:start + GRID_ROW]
                 span = ' %d–%d' % (start + 1, start + len(part)) if len(items) > GRID_ROW else ''
                 yield title + span, block.get('id'), part
+
+    def libraryRows(self, path, slots):
+        """(title, None, [items]) for a channel's whole library, A to Z.
+
+        Joyn puts favourites first and starts the alphabet over in places;
+        sorted here, a row's name tells which letters it holds. The rows grow
+        past their usual length only when there are fewer slots than needed.
+        """
+        entries = []
+        for asset in self.cached('library', path, self.api.library):
+            if KINDS.get(asset.get('__typename')) in POSTER_KINDS:
+                made = []
+                if self.addAsset(asset, made) is not None:
+                    entries.append((sortKey(asset.get('title') or ''), asset.get('title') or '', made[0]))
+        entries.sort(key=lambda entry: entry[0])
+        size = max(GRID_ROW, -(-len(entries) // max(slots, 1)))
+        name = self.localLang(30077) or 'All titles'
+        for start in range(0, len(entries), size):
+            part = entries[start:start + size]
+            ends = [initial(part[0][1]), initial(part[-1][1])]
+            if ends[0] == ends[1]:
+                # Several rows can share a letter (Das, Der, Die); name their titles.
+                ends = [shorten(part[0][1]), shorten(part[-1][1])]
+            span = ': ' + ' – '.join(ends) if len(entries) > size else ''
+            yield name + span, None, [item for _, _, item in part]
 
     def tile(self, asset):
         """(url, item, True, path, title) for what opens a page of its own.
@@ -319,6 +372,9 @@ class JoynAddon(object):
             seasons.append({'id': season.get('id'), 'number': season.get('number'),
                             'count': season.get('numberOfEpisodes') or len(season.get('episodes') or []),
                             'plus': isPlus(season)})
+        if self.hidePlus:
+            # A series that is all Joyn+ keeps its seasons: it was opened on purpose.
+            seasons = [season for season in seasons if not season['plus']] or seasons
         return series, seasons
 
     def episodeItems(self, season, title):
