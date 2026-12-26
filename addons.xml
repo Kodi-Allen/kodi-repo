@@ -153,7 +153,7 @@ LG non pubblica la sua guida TV per l'Europa. L'add-on mostra i programmi dei ca
         <source>https://github.com/Kodi-Allen/kodi-repo</source>
     </extension>
 </addon>
-<addon id="plugin.video.parkstream" name="ParkStream" version="1.0.2+matrix.1" provider-name="Kodi-Allen">
+<addon id="plugin.video.parkstream" name="ParkStream" version="1.1.0+matrix.1" provider-name="Kodi-Allen">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -161,15 +161,18 @@ LG non pubblica la sua guida TV per l'Europa. L'add-on mostra i programmi dei ca
         <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-		<path>zips/plugin.video.parkstream/plugin.video.parkstream-1.0.2+matrix.1.zip</path>
+		<path>zips/plugin.video.parkstream/plugin.video.parkstream-1.1.0+matrix.1.zip</path>
         <platform>all</platform>
         <summary lang="en_GB">Unofficial Kodi video add-on for South Park.</summary>
         <description lang="en_GB">Browse and watch South Park episodes from the official South Park websites, with season covers, episode stills, season descriptions and premiere dates. The location setting selects the audio and metadata language, for example Germany (German) or North America (English). Episodes that come with more than one audio track show all of them in the player's audio menu.
 
 ParkStream is an independently maintained fork of plugin.video.southpark_unofficial by Giovanni Dante Grazioli (wargio).</description>
         <disclaimer lang="en_GB">ParkStream is unofficial and not affiliated with or endorsed by South Park Studios, Comedy Central or Paramount. South Park and all related titles, characters and artwork are trademarks and copyrights of their respective owners. Episode availability depends on your location. Check your local laws before use.</disclaimer>
-        <news>1.0.2
-- Removed inputstream.adaptive completely; ParkStream plays HLS streams through Kodi's own player</news>
+        <news>1.1.0
+- The episode list now comes directly from the official South Park websites; new seasons appear by themselves as soon as the site plays them
+- Fixed: "North America[EN]" plays in the USA
+- Episodes start much faster
+- Episodes the site has locked at your location are no longer listed</news>
         <language>en de</language>
         <license>GPL-2.0-only</license>
         <source>https://github.com/Kodi-Allen/plugin.video.parkstream</source>

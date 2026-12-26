@@ -12,7 +12,7 @@ by Giovanni Dante Grazioli (wargio) and is distributed through the
 | | |
 |---|---|
 | Add-on ID | `plugin.video.parkstream` |
-| Current version | 1.0.2+matrix.1 |
+| Current version | 1.1.0+matrix.1 |
 | Kodi version | Kodi 21 (Omega) |
 | Category | Video add-ons |
 | License | GPL-2.0-only |
@@ -34,8 +34,8 @@ by Giovanni Dante Grazioli (wargio) and is distributed through the
 
 ## Features
 
-- **Browse South Park by season.** All 26 seasons are listed with a season cover, a season
-  description and the year of the first broadcast.
+- **Browse South Park by season.** Every season with free episodes is listed with a cover, a
+  description and the year of the first broadcast. New seasons appear by themselves.
 - **Episode artwork and information.** Each episode shows its official still, plot, runtime and
   original air date.
 - **Streams from the official South Park websites.** Episodes are played through Kodi's own
@@ -103,8 +103,8 @@ Installing through the repository gives you automatic updates.
 
 ### Alternative: manual ZIP installation
 
-1. Download `plugin.video.parkstream-1.0.2+matrix.1.zip` from the
-   [ParkStream 1.0.2 release](https://github.com/Kodi-Allen/plugin.video.parkstream/releases/tag/v1.0.2).
+1. Download `plugin.video.parkstream-1.1.0+matrix.1.zip` from the
+   [ParkStream 1.1.0 release](https://github.com/Kodi-Allen/plugin.video.parkstream/releases/tag/v1.1.0).
 2. Switch on **Unknown sources** as described above.
 3. Open **Settings → Add-ons → Install from zip file** and select the downloaded file.
 
@@ -133,26 +133,30 @@ folder or return to ParkStream.
 
 ### Locations
 
-| Geo Location | Official site | Status |
+The official website sends every viewer to the site for their country. ParkStream follows it and
+uses the edition that fits your setting:
+
+| Geo Location | Austria, Germany | USA |
 |---|---|---|
-| North America[EN] | southpark.de/en (English version of the German site) | Tested from Germany |
-| Germany | southpark.de | Tested from Germany |
-| Sweden | southparkstudios.nu | Streams resolve when tested from Germany; audio language not verified |
-| Europe | southparkstudios.com | Streams resolve when tested from Germany; audio language not verified |
-| North America[ES] | southparkstudios.com | Not reachable from Germany; not tested |
-| Brasil | southparkstudios.com.br | Not reachable from Germany; not tested |
-| Latin America[ES] | southpark.lat | Not reachable from Germany; not tested |
+| North America[EN] | English | English |
+| Germany | German | English |
+| North America[ES], Latin America[ES] | English | Spanish |
+| Sweden, Europe, Brasil | English | English |
+
+Tested in December 2026 from Austria, Germany and the USA. If the website keeps you on the site
+of another country, ParkStream uses the language of that site.
 
 ## Known limitations
 
 - **Geographic availability.** The official sites decide which content they serve to your
   location. A site may redirect or refuse requests from other countries.
-- **Regional catalogues.** Episode lists differ between locations, and a few episodes are not
-  offered in every language. The Spanish episode lists currently end with season 25.
+- **Different selections.** In Austria and Germany almost every episode up to season 26 is free. In
+  the USA it is a changing selection, 29 episodes in December 2026. ParkStream lists only episodes
+  the site plays at your location. Seasons 27 to 29 are not free in these countries at the moment;
+  they appear by themselves as soon as they are.
 - **Advertising.** The official streams contain inserted advertising breaks.
 - **No subtitles.** The current video service does not provide subtitles to the add-on.
-- **Start-up time.** An episode usually takes 10–15 seconds to start. On slow connections Kodi
-  can time out while opening the stream.
+- **Start-up time.** An episode usually takes 5–10 seconds to start, longer on slow connections.
 - **Partially translated descriptions.** Season descriptions are not available in every
   language; missing translations fall back to English.
 
@@ -162,17 +166,15 @@ folder or return to ParkStream.
 |---|---|
 | "It's not available, sorry" | The episode is not offered for the selected location, or the stream could not be resolved. Try again later or choose another *Geo Location*. |
 | Wrong audio or description language | Check *Geo Location* and confirm the dialog with **OK**. Then open a season or return to ParkStream so that the list is reloaded. |
-| Episode list is outdated | Run **Clear cache** in the settings and open ParkStream again. |
-| Playback does not start | Wait up to 15 seconds, then try again. On slow connections the first attempt can time out. |
+| Episode list is outdated | It is refreshed every 12 hours. To refresh it at once, run **Clear cache** in the settings and open ParkStream again. |
+| Playback does not start | Wait up to 30 seconds, then try again. |
 | Settings are not saved | Close the settings dialog with **OK**; **Cancel** and *Back* discard changes. |
 | ParkStream is missing in the repository | Make sure **Unknown sources** is switched on and the Kodi Allen Repository is installed, then look under **Video add-ons**. |
 
 ## Data sources
 
-- Episode lists: the `addon-data` branch of
-  [wargio/plugin.video.southpark_unofficial](https://github.com/wargio/plugin.video.southpark_unofficial/tree/addon-data).
-- Streams, episode stills, runtimes and the English and German season descriptions: the official
-  South Park websites.
+- Episode lists, streams, episode stills, runtimes and the English and German season descriptions:
+  the official South Park websites.
 - Spanish and Portuguese season descriptions: [TheTVDB](https://thetvdb.com/series/south-park).
 
 ## Credits, license and disclaimer
