@@ -1,0 +1,150 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_gb\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32000"
+msgid "VPN Proxy"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Proxies"
+msgstr ""
+
+msgctxt "#32002"
+msgid "Add-ons"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Status"
+msgstr ""
+
+msgctxt "#32004"
+msgid "VPN routing"
+msgstr ""
+
+msgctxt "#32011"
+msgid "On"
+msgstr ""
+
+msgctxt "#32012"
+msgid "Off: all add-ons use the normal connection"
+msgstr ""
+
+msgctxt "#32013"
+msgid "None yet"
+msgstr ""
+
+msgctxt "#32014"
+msgid "%d add-ons use a proxy"
+msgstr ""
+
+msgctxt "#32015"
+msgid "Last connections and errors"
+msgstr ""
+
+msgctxt "#32020"
+msgid "Add proxy"
+msgstr ""
+
+msgctxt "#32021"
+msgid "For example a gluetun container"
+msgstr ""
+
+msgctxt "#32022"
+msgid "Name"
+msgstr ""
+
+msgctxt "#32023"
+msgid "Type"
+msgstr ""
+
+msgctxt "#32024"
+msgid "Address"
+msgstr ""
+
+msgctxt "#32025"
+msgid "Port"
+msgstr ""
+
+msgctxt "#32026"
+msgid "User name"
+msgstr ""
+
+msgctxt "#32027"
+msgid "Password"
+msgstr ""
+
+msgctxt "#32028"
+msgid "None"
+msgstr ""
+
+msgctxt "#32030"
+msgid "Test connection"
+msgstr ""
+
+msgctxt "#32031"
+msgid "Shows exit IP and country"
+msgstr ""
+
+msgctxt "#32032"
+msgid "Save"
+msgstr ""
+
+msgctxt "#32033"
+msgid "Delete"
+msgstr ""
+
+msgctxt "#32034"
+msgid "Delete this proxy and its add-on assignments?"
+msgstr ""
+
+msgctxt "#32035"
+msgid "Testing %s …"
+msgstr ""
+
+msgctxt "#32036"
+msgid "Connection works.[CR]IP: %s[CR]Country: %s, %s[CR]Network: %s"
+msgstr ""
+
+msgctxt "#32037"
+msgid "Connection failed.[CR]%s"
+msgstr ""
+
+msgctxt "#32038"
+msgid "Save the changes?"
+msgstr ""
+
+msgctxt "#32039"
+msgid "The port must be between 1 and 65535."
+msgstr ""
+
+msgctxt "#32040"
+msgid "Normal connection"
+msgstr ""
+
+msgctxt "#32041"
+msgid "No proxy entered yet. Add one now?"
+msgstr ""
+
+msgctxt "#32050"
+msgid "Proxy \"%s\" is not working"
+msgstr ""
+
+msgctxt "#32051"
+msgid "The service is still starting. Please wait a few seconds."
+msgstr ""
+
+msgctxt "#32052"
+msgid "Local router: port %d"
+msgstr ""
+
+msgctxt "#32053"
+msgid "Player and pictures: %s"
+msgstr ""
+
+msgctxt "#32054"
+msgid "No connections through a proxy yet"
+msgstr ""

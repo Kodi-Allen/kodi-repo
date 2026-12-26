@@ -2,8 +2,8 @@
 
 **Community add-ons for streaming, Blu-ray playback and a richer Kodi library.**
 
-Discover TubiTV, Joyn, Samsung TV Plus and ParkStream, play disc playlists with MPLS STRM Player, manage library
-artwork, and customise Kodi with Aeon Tajo Tweaked. This repository distributes original tools and
+Discover TubiTV, Joyn, Samsung TV Plus and ParkStream, play disc playlists with MPLS STRM Player, send single video
+add-ons through a VPN with VPN Proxy, manage library artwork, and customise Kodi with Aeon Tajo Tweaked. This repository distributes original tools and
 maintained community forks, with Kodi 21 (Omega) as its main target.
 
 **[Download repository installer](https://raw.githubusercontent.com/Kodi-Allen/kodi-repo/main/repository.kodiallen/repository.kodiallen-1.0.1.zip)**
@@ -41,6 +41,7 @@ Versions below match the repository's published add-on feeds.
 | **[Samsung TV Plus](plugin.video.samsungtvplus.kodiallen/README.md)** | The free Samsung TV Plus channels for Italy: live TV guide with now and next, channel rows, favourites and search in its own interface. | `0.1.0` | Video add-ons |
 | **[ParkStream](docs/parkstream/README.md)** | Browse South Park seasons and episodes from the official regional websites, with artwork, descriptions and a random episode option. | `1.0.2+matrix.1` | Video add-ons |
 | **[MPLS STRM Player](plugin.video.mpls.strm.player)** | Play Blu-ray/UHD MPLS playlists from `.strm` files and create STRM files using thediscdb.com. | `4.1.0` | Video add-ons |
+| **[VPN Proxy](service.vpnproxy.kodiallen/README.md)** | Send single video add-ons through your own HTTP or SOCKS5 proxy, for example a gluetun VPN container. Everything else keeps the normal connection. | `0.1.0` | Program add-ons |
 | **[Artwork Beef](script.artwork.beef)** | Download and manage extra artwork for movies, TV shows and music. This distribution includes Python 3 and Kodi Omega fixes. | `0.28.10` | Program add-ons |
 | **[MyMovies Back Artwork Copy](script.mymovies.backcopy/README.md)** | Copy `mymovies-back.jpg` to `back.jpg` in your video library folders, manually or on a schedule. | `1.3.0` | Program add-ons |
 | **[Aeon Tajo Tweaked](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked)** | Restores the classic Aeon Tajo Leia-style horizontal home menu and bold typography on Kodi 21 Omega, with maintained Live TV/PVR fixes. | `1.0.2` | Look and feel → Skin |
@@ -63,6 +64,9 @@ The repository add-on itself is **Kodi Allen Repository `1.0.1`**.
 - **Samsung TV Plus** is unofficial and covers Italy. Some channels play only from an Italian
   connection; Samsung's Widevine channels are licensed to Samsung devices only and are not
   listed. See the [Samsung TV Plus documentation](plugin.video.samsungtvplus.kodiallen/README.md#region-and-network).
+- **VPN Proxy** needs a proxy of your own; it is not a VPN client and includes no VPN service.
+  Streaming services may still block VPN addresses. See the
+  [VPN Proxy documentation](service.vpnproxy.kodiallen/README.md#limits).
 - **ParkStream** is unofficial. Episode availability and audio language depend on the official
   regional site. See its [known limitations](docs/parkstream/README.md#known-limitations).
 
@@ -78,6 +82,11 @@ These screenshots show the published add-ons. Select an image to open the full v
 |---|---|
 | [![TubiTV home screen with navigation, featured titles and film posters](plugin.video.tubitv/resources/screenshots/home.jpg)](plugin.video.tubitv/resources/screenshots/home.jpg) | [![ParkStream season list in Kodi with season cover and description](docs/parkstream/screenshots/parkstream-kodi-season-list.jpg)](docs/parkstream/screenshots/parkstream-kodi-season-list.jpg) |
 | [Features, settings and more screenshots](plugin.video.tubitv/README.md) | [Installation, settings and more screenshots](docs/parkstream/README.md) |
+
+| VPN Proxy — Main menu | VPN Proxy — One proxy per add-on |
+|---|---|
+| [![VPN Proxy main menu with proxies, add-ons, status and on/off switch](service.vpnproxy.kodiallen/resources/screenshots/menu.jpg)](service.vpnproxy.kodiallen/resources/screenshots/menu.jpg) | [![VPN Proxy list of video add-ons with the proxy each one uses](service.vpnproxy.kodiallen/resources/screenshots/addons.jpg)](service.vpnproxy.kodiallen/resources/screenshots/addons.jpg) |
+| [Set-up guide and gluetun example](service.vpnproxy.kodiallen/README.md#set-up) | [How it works and limits](service.vpnproxy.kodiallen/README.md#how-it-works) |
 
 ParkStream's screenshots show Kodi 21.1 with the Aeon Tajo skin. Its appearance changes with
 your Kodi skin; TubiTV provides its own interface.
@@ -95,6 +104,9 @@ your Kodi skin; TubiTV provides its own interface.
   [report it here](https://github.com/Kodi-Allen/kodi-repo/issues).
 - **Samsung TV Plus problem:** read the
   [Samsung TV Plus documentation](plugin.video.samsungtvplus.kodiallen/README.md), then
+  [report it here](https://github.com/Kodi-Allen/kodi-repo/issues).
+- **VPN Proxy problem:** check the
+  [troubleshooting table](service.vpnproxy.kodiallen/README.md#troubleshooting), then
   [report it here](https://github.com/Kodi-Allen/kodi-repo/issues).
 - **General Kodi help:** visit the [Kodi community forum](https://forum.kodi.tv/).
 
@@ -117,6 +129,7 @@ kodi-repo/
 ├── repository.kodiallen/       # Repository installer and metadata
 ├── plugin.video.*/            # Video add-ons and their versioned ZIP files
 ├── script.*/                  # Library and artwork tools with ZIP files
+├── service.*/                 # Background services with ZIP files
 ├── docs/parkstream/           # User documentation and Kodi screenshots
 ├── skin.aeon.tajo/resources/  # Earlier skin package artwork
 ├── skin.aeon.tajo.tweaked/    # Tweaked skin artwork; ZIP is in Releases

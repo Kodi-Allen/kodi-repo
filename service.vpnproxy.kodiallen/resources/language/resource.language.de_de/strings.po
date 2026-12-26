@@ -1,0 +1,150 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de_de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32000"
+msgid "VPN Proxy"
+msgstr "VPN-Proxy"
+
+msgctxt "#32001"
+msgid "Proxies"
+msgstr "Proxys"
+
+msgctxt "#32002"
+msgid "Add-ons"
+msgstr "Add-ons zuordnen"
+
+msgctxt "#32003"
+msgid "Status"
+msgstr "Status"
+
+msgctxt "#32004"
+msgid "VPN routing"
+msgstr "VPN-Leitung"
+
+msgctxt "#32011"
+msgid "On"
+msgstr "Ein"
+
+msgctxt "#32012"
+msgid "Off: all add-ons use the normal connection"
+msgstr "Aus: alle Add-ons nutzen die normale Verbindung"
+
+msgctxt "#32013"
+msgid "None yet"
+msgstr "Noch keine eingetragen"
+
+msgctxt "#32014"
+msgid "%d add-ons use a proxy"
+msgstr "%d Add-ons laufen über einen Proxy"
+
+msgctxt "#32015"
+msgid "Last connections and errors"
+msgstr "Letzte Verbindungen und Fehler"
+
+msgctxt "#32020"
+msgid "Add proxy"
+msgstr "Proxy hinzufügen"
+
+msgctxt "#32021"
+msgid "For example a gluetun container"
+msgstr "Zum Beispiel ein gluetun-Container"
+
+msgctxt "#32022"
+msgid "Name"
+msgstr "Name"
+
+msgctxt "#32023"
+msgid "Type"
+msgstr "Typ"
+
+msgctxt "#32024"
+msgid "Address"
+msgstr "Adresse"
+
+msgctxt "#32025"
+msgid "Port"
+msgstr "Port"
+
+msgctxt "#32026"
+msgid "User name"
+msgstr "Benutzername"
+
+msgctxt "#32027"
+msgid "Password"
+msgstr "Passwort"
+
+msgctxt "#32028"
+msgid "None"
+msgstr "Keiner"
+
+msgctxt "#32030"
+msgid "Test connection"
+msgstr "Verbindung testen"
+
+msgctxt "#32031"
+msgid "Shows exit IP and country"
+msgstr "Zeigt Ausgangs-IP und Land"
+
+msgctxt "#32032"
+msgid "Save"
+msgstr "Speichern"
+
+msgctxt "#32033"
+msgid "Delete"
+msgstr "Löschen"
+
+msgctxt "#32034"
+msgid "Delete this proxy and its add-on assignments?"
+msgstr "Diesen Proxy und seine Add-on-Zuordnungen löschen?"
+
+msgctxt "#32035"
+msgid "Testing %s …"
+msgstr "%s wird getestet …"
+
+msgctxt "#32036"
+msgid "Connection works.[CR]IP: %s[CR]Country: %s, %s[CR]Network: %s"
+msgstr "Verbindung steht.[CR]IP: %s[CR]Land: %s, %s[CR]Netz: %s"
+
+msgctxt "#32037"
+msgid "Connection failed.[CR]%s"
+msgstr "Keine Verbindung.[CR]%s"
+
+msgctxt "#32038"
+msgid "Save the changes?"
+msgstr "Änderungen speichern?"
+
+msgctxt "#32039"
+msgid "The port must be between 1 and 65535."
+msgstr "Der Port muss zwischen 1 und 65535 liegen."
+
+msgctxt "#32040"
+msgid "Normal connection"
+msgstr "Normale Verbindung"
+
+msgctxt "#32041"
+msgid "No proxy entered yet. Add one now?"
+msgstr "Noch kein Proxy eingetragen. Jetzt einen anlegen?"
+
+msgctxt "#32050"
+msgid "Proxy \"%s\" is not working"
+msgstr "Proxy „%s“ funktioniert nicht"
+
+msgctxt "#32051"
+msgid "The service is still starting. Please wait a few seconds."
+msgstr "Der Dienst startet noch. Bitte ein paar Sekunden warten."
+
+msgctxt "#32052"
+msgid "Local router: port %d"
+msgstr "Lokaler Router: Port %d"
+
+msgctxt "#32053"
+msgid "Player and pictures: %s"
+msgstr "Player und Bilder: %s"
+
+msgctxt "#32054"
+msgid "No connections through a proxy yet"
+msgstr "Noch keine Verbindung über einen Proxy"
