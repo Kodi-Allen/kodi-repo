@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Joyn's start page: two featured cards over its first poster rows."""
+import itertools
 import os
 import threading
 import time
@@ -20,9 +21,11 @@ CAROUSEL_INTERVAL = 15.0
 FEATURED_INTERVAL = 10.0
 ROOT = catalog.ROOT
 START_PAGE = '/'
-# Rows 2-4 below the first: the next poster rows of Joyn's start page, in
-# its order.
-MORE_ROWS = (110, 120, 130)
+# The rows below the first: everything else on Joyn's start page, in its
+# order. The skin holds 31 of them; an unused one stays hidden. Each has one
+# list per kind of row, told apart by the offset of its id.
+MORE_ROWS = tuple(range(110, 420, 10))
+KIND_OFFSET = {catalog.POSTERS: 0, catalog.SQUARE: 1000, catalog.BANNER: 2000}
 RETURN_HOME = 'joyn.return.home'
 
 
@@ -36,6 +39,7 @@ class JoynHome(xbmcgui.WindowXML):
         # The navbar page the home loop opens next, and a region to change to.
         self.pageRequested = None
         self.seriesRequested = None
+        self.landingRequested = None
         self.switchTo = None
         self.started = False
         self.closed = False
@@ -70,20 +74,27 @@ class JoynHome(xbmcgui.WindowXML):
         threading.Thread(target=self.loadRow, daemon=True).start()
 
     def loadRow(self):
-        rows, featured = [], []
+        first, rows, featured = None, iter(()), []
         try:
             blocks = self.addon.page(START_PAGE)
             featured = self.addon.featured(blocks)
-            rows = self.addon.rows([block for block in blocks if block.get('__typename') != catalog.HERO])
-            status = '' if rows else (self.addon.localLang(30073) or
-                                      'No titles available. Press Back to return.')
+            rows = self.addon.lanes([block for block in blocks if block.get('__typename') != catalog.HERO])
+            # The first row is always one of posters; tiles before it move below.
+            before = []
+            for row in rows:
+                if row[0] == catalog.POSTERS:
+                    first = row
+                    break
+                before.append(row)
+            rows = itertools.chain(before, rows)
+            status = '' if first else (self.addon.localLang(30073) or
+                                       'No titles available. Press Back to return.')
         except Exception as err:
             # API exception messages may contain URLs; log only the type.
             self.addon.note('JOYN-UI load failed: ' + type(err).__name__, xbmc.LOGERROR)
-            rows = []
             status = (self.addon.localLang(30074) or
                       'Could not load titles. Press Back and try again.')
-        title, _, items = rows[0] if rows else ('', None, [])
+        _, title, items = first or (None, '', [])
         with self.lock:
             if self.closed:
                 return
@@ -95,15 +106,35 @@ class JoynHome(xbmcgui.WindowXML):
             self.nextAdvance = time.monotonic() + CAROUSEL_INTERVAL
             self.setProperty('joyn.status', status)
             self.addon.note('JOYN-UI loaded %d items' % len(items))
-            for slot, (rowTitle, rowId, rowItems) in zip(MORE_ROWS, rows[1:]):
-                self.rowItems[slot] = rowItems
-                self.getControl(slot).addItems([item for _, item, _ in rowItems])
-                self.setProperty('joyn.row%d' % slot, rowTitle)
-                self.addon.note('JOYN-UI row %d: %s, %d items' % (slot, rowId, len(rowItems)))
             self.featured = featured
             self.nextFeatured = time.monotonic() + FEATURED_INTERVAL
             self.addon.note('JOYN-UI featured loaded: %d items' % len(featured))
             self.showFeatured()
+        self.loadMore(rows)
+
+    def loadMore(self, rows):
+        """Fill the rows below the first, one by one, while Home is in use.
+
+        The page Joyn delivered already holds them; only the list items are
+        still to be made. The lock is free between two rows, so remote
+        control presses are answered in the meantime.
+        """
+        started, used = time.monotonic(), 0
+        try:
+            for slot, (kind, title, items) in zip(MORE_ROWS, rows):
+                with self.lock:
+                    if self.closed:
+                        return
+                    controlId = slot + KIND_OFFSET[kind]
+                    self.rowItems[controlId] = items
+                    self.getControl(controlId).addItems([entry[1] for entry in items])
+                    self.setProperty('joyn.row%d' % slot, title)
+                    # Last: this shows the row and lets the focus enter it.
+                    self.setProperty('joyn.kind%d' % slot, kind)
+                    used += 1
+        except Exception as err:
+            self.addon.note('JOYN-UI rows failed: ' + type(err).__name__, xbmc.LOGERROR)
+        self.addon.note('JOYN-UI %d more rows in %.2f s' % (used, time.monotonic() - started))
 
     def showFeatured(self):
         titles = []
@@ -156,6 +187,10 @@ class JoynHome(xbmcgui.WindowXML):
         else:
             return
         if not 0 <= position < len(items):
+            return
+        if controlId > KIND_OFFSET[catalog.SQUARE]:
+            # A channel, theme or campaign opens its own page above Home.
+            self.landingRequested = items[position][3:5]
             return
         url, item, isFolder = items[position][:3]
         self.addon.note('JOYN-UI select %d (%s)' % (
@@ -327,6 +362,16 @@ def showHome(addon, idle=None, cover=None):
                 if series.showSeries(addon, url, item, idle):
                     window.closed = True
                     break
+                continue
+            if window.landingRequested and window.windowId:
+                landing, window.landingRequested = window.landingRequested, None
+                navbar, abandoned = pages.showPage(addon, nav.HOME, idle, landing)
+                if abandoned:
+                    window.closed = True
+                    break
+                # Back keeps the focus on the tile that opened the page.
+                if navbar:
+                    window.onClick(navbar)
                 continue
             window.advanceIfIdle()
             delay = max(0.1, min(1.0, min(window.nextAdvance, window.nextFeatured) - time.monotonic()))

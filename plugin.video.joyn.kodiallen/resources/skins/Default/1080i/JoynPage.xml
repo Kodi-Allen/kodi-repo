@@ -329,7 +329,7 @@
                     <left>88</left><top>40</top><width>1728</width><height>436</height>
                     <offsetx>8</offsetx><offsety>16</offsety>
                     <orientation>horizontal</orientation>
-                    <onleft>100</onleft><onright>100</onright><onup condition="String.IsEqual(Window.Property(joyn.page.entry),304)">304</onup><onup condition="String.IsEqual(Window.Property(joyn.page.entry),305)">305</onup><onup>303</onup><ondown>110</ondown>
+                    <onleft>100</onleft><onright>100</onright><onup condition="String.IsEqual(Window.Property(joyn.page.entry),301)">301</onup><onup condition="String.IsEqual(Window.Property(joyn.page.entry),304)">304</onup><onup condition="String.IsEqual(Window.Property(joyn.page.entry),305)">305</onup><onup>303</onup><ondown>110</ondown>
                     <scrolltime>0</scrolltime>
                     <itemlayout width="288" height="420">
                         <control type="image">
@@ -343,7 +343,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -381,7 +381,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(100)</visible>
                         </control>
@@ -415,7 +415,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(100)</visible>
                         </control>
@@ -471,7 +471,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -509,7 +509,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(110)</visible>
                         </control>
@@ -543,7 +543,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(110)</visible>
                         </control>
@@ -599,7 +599,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -637,7 +637,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(120)</visible>
                         </control>
@@ -671,7 +671,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(120)</visible>
                         </control>
@@ -727,7 +727,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -765,7 +765,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(130)</visible>
                         </control>
@@ -799,7 +799,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(130)</visible>
                         </control>
@@ -855,7 +855,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -893,7 +893,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(140)</visible>
                         </control>
@@ -927,7 +927,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(140)</visible>
                         </control>
@@ -983,7 +983,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -1021,7 +1021,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(150)</visible>
                         </control>
@@ -1055,7 +1055,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(150)</visible>
                         </control>
@@ -1111,7 +1111,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -1149,7 +1149,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(160)</visible>
                         </control>
@@ -1183,7 +1183,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(160)</visible>
                         </control>
@@ -1239,7 +1239,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -1277,7 +1277,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(170)</visible>
                         </control>
@@ -1311,7 +1311,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(170)</visible>
                         </control>
@@ -1367,7 +1367,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -1405,7 +1405,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(180)</visible>
                         </control>
@@ -1439,7 +1439,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(180)</visible>
                         </control>
@@ -1495,7 +1495,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -1533,7 +1533,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(190)</visible>
                         </control>
@@ -1567,7 +1567,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(190)</visible>
                         </control>
@@ -1623,7 +1623,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -1661,7 +1661,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(200)</visible>
                         </control>
@@ -1695,7 +1695,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(200)</visible>
                         </control>
@@ -1751,7 +1751,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -1789,7 +1789,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(210)</visible>
                         </control>
@@ -1823,7 +1823,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(210)</visible>
                         </control>
@@ -1879,7 +1879,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -1917,7 +1917,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(220)</visible>
                         </control>
@@ -1951,7 +1951,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(220)</visible>
                         </control>
@@ -2007,7 +2007,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -2045,7 +2045,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(230)</visible>
                         </control>
@@ -2079,7 +2079,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(230)</visible>
                         </control>
@@ -2135,7 +2135,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -2173,7 +2173,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(240)</visible>
                         </control>
@@ -2207,7 +2207,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(240)</visible>
                         </control>
@@ -2263,7 +2263,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -2301,7 +2301,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(250)</visible>
                         </control>
@@ -2335,7 +2335,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(250)</visible>
                         </control>
@@ -2391,7 +2391,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -2429,7 +2429,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(260)</visible>
                         </control>
@@ -2463,7 +2463,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(260)</visible>
                         </control>
@@ -2519,7 +2519,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -2557,7 +2557,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(270)</visible>
                         </control>
@@ -2591,7 +2591,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(270)</visible>
                         </control>
@@ -2647,7 +2647,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -2685,7 +2685,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(280)</visible>
                         </control>
@@ -2719,7 +2719,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(280)</visible>
                         </control>
@@ -2775,7 +2775,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -2813,7 +2813,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(290)</visible>
                         </control>
@@ -2847,7 +2847,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(290)</visible>
                         </control>
@@ -2903,7 +2903,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -2941,7 +2941,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(300)</visible>
                         </control>
@@ -2975,7 +2975,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(300)</visible>
                         </control>
@@ -3031,7 +3031,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -3069,7 +3069,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(310)</visible>
                         </control>
@@ -3103,7 +3103,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(310)</visible>
                         </control>
@@ -3159,7 +3159,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -3197,7 +3197,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(320)</visible>
                         </control>
@@ -3231,7 +3231,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(320)</visible>
                         </control>
@@ -3287,7 +3287,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -3325,7 +3325,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(330)</visible>
                         </control>
@@ -3359,7 +3359,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(330)</visible>
                         </control>
@@ -3415,7 +3415,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -3453,7 +3453,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(340)</visible>
                         </control>
@@ -3487,7 +3487,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(340)</visible>
                         </control>
@@ -3543,7 +3543,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -3581,7 +3581,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(350)</visible>
                         </control>
@@ -3615,7 +3615,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(350)</visible>
                         </control>
@@ -3671,7 +3671,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -3709,7 +3709,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(360)</visible>
                         </control>
@@ -3743,7 +3743,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(360)</visible>
                         </control>
@@ -3799,7 +3799,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -3837,7 +3837,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(370)</visible>
                         </control>
@@ -3871,7 +3871,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(370)</visible>
                         </control>
@@ -3927,7 +3927,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -3965,7 +3965,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(380)</visible>
                         </control>
@@ -3999,7 +3999,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(380)</visible>
                         </control>
@@ -4055,7 +4055,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -4093,7 +4093,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(390)</visible>
                         </control>
@@ -4127,7 +4127,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(390)</visible>
                         </control>
@@ -4183,7 +4183,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -4221,7 +4221,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(400)</visible>
                         </control>
@@ -4255,7 +4255,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(400)</visible>
                         </control>
@@ -4311,7 +4311,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                         </control>
                         <control type="image">
@@ -4349,7 +4349,7 @@
                         </control>
                         <control type="image">
                             <left>-5</left><top>-9.5</top><width>274</width><height>411</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>Control.HasFocus(410)</visible>
                         </control>
@@ -4383,7 +4383,7 @@
                         </control>
                         <control type="image">
                             <left>4</left><top>4</top><width>256</width><height>384</height>
-                            <aspectratio>keep</aspectratio>
+                            <aspectratio>scale</aspectratio>
                             <texture background="true">$INFO[ListItem.Art(poster)]</texture>
                             <visible>!Control.HasFocus(410)</visible>
                         </control>

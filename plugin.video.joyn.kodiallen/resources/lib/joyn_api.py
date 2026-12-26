@@ -49,6 +49,9 @@ QUERIES = {
     'navigation': ('Navigation', '818622ff5afe143664241034ba0c537650ec9a2eeae4d568830b47d8de605b7e'),
     'landing': ('LandingPageClient', '5838ac6b328cda91a70da264d5be09d4735cf95de8d9ee00cec60e77fcc3df08'),
     'blocks': ('LandingBlocks', '1655591f83b0dc1508ad4d52c5f37f72d410f48ad08c3e5f2de8622f86a21c68'),
+    'collection': ('PageCollectionsDetail', 'bf3a273afa54de5a577de160cc82e55824b0e92c87c8bb0b470087eedaeb7c18'),
+    'channel': ('DetailChannelPageServerSide', '541b6c76efa15845e962bf76bb376f576e144873784b231b7f79cb94ef1dc7f1'),
+    'library': ('PageDetailMediaLibrary', 'f61159391eed95487997fe2a9eab1fe25198e12b35f6206f60eb9f477187fab3'),
     'series': ('SeriesDetailNewPageStatic', 'e867452d17ef36e5c077db5cdcad7563a9aebede497c24ac8fae779723bc462d'),
     'season': ('Season', 'ee2396bb1b7c9f800e5cefd0b341271b7213fceb4ebe18d5a30dab41d703009f'),
     'movie': ('PageMovieDetailStatic', '9ae6bcd8c45a5e350438d1cc415a022fe053e938c93438509f60ae3abb425fa7'),
@@ -71,6 +74,8 @@ PLAYLIST_BODY = json.dumps({
 
 LIVE, VOD = 'LIVE', 'VOD'
 SEASON_PAGE = 32          # the most Season returns per request
+LIBRARY_PAGE = 32         # titles per request of a channel's library
+LIBRARY_MAX = 192         # titles shown of a channel's library at most
 TIMEOUT = 20
 # Anonymous tokens last 24 h; renew a little before that.
 TOKEN_MARGIN = 600
@@ -340,16 +345,40 @@ class JoynApi(object):
         """A landing page's blocks: its first blocks in full, then the lazy rest.
 
         Lazy blocks arrive without assets; they are fetched in one more call.
-        A page with no lazy blocks costs a single request.
+        A page with no lazy blocks costs a single request. Themes and channel
+        libraries are pages of another kind, each with its own query.
         """
-        page = self.query('landing', {'path': path}).get('page') or {}
+        if path.startswith('/collections/'):
+            return list((self.query('collection', {'path': path}).get('page') or {}).get('blocks') or [])
+        channel = path.startswith(('/mediatheken/', '/channels/'))
+        page = {} if channel else self.query('landing', {'path': path}).get('page') or {}
+        if not page.get('blocks'):
+            # Some libraries (/puls24) have a path like any landing page.
+            channel = True
+            page = self.query('channel', {'path': path}).get('page') or {}
         blocks = list(page.get('blocks') or [])
         lazy = [block.get('id') for block in page.get('lazyBlocks') or [] if block.get('id')]
         if lazy:
             loaded = dict((block.get('id'), block) for block in
                           self.query('blocks', {'ids': lazy}).get('blocks') or [])
             blocks.extend(loaded[blockId] for blockId in lazy if blockId in loaded)
+        if channel:
+            # A library's grid arrives without its titles.
+            for block in blocks:
+                if block.get('__typename') == 'Grid' and not block.get('assets'):
+                    block['assets'] = self.library(path)
         return blocks
+
+    def library(self, path):
+        """A channel's titles from its library, page by page up to a limit."""
+        assets = []
+        while len(assets) < LIBRARY_MAX:
+            batch = (self.query('library', {'path': path, 'first': LIBRARY_PAGE, 'offset': len(assets)})
+                     .get('page') or {}).get('assets') or []
+            assets.extend(batch)
+            if len(batch) < LIBRARY_PAGE:
+                break
+        return assets
 
     def series(self, path):
         """The series page: the series itself, with every season it lists."""

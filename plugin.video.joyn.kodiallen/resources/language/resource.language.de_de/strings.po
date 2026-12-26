@@ -28,6 +28,14 @@ msgctxt "#30076"
 msgid "%d categories"
 msgstr "%d Kategorien"
 
+msgctxt "#30077"
+msgid "All titles"
+msgstr "Alle Titel"
+
+msgctxt "#30078"
+msgid "Highlights"
+msgstr "Highlights"
+
 msgctxt "#30201"
 msgid "Austria"
 msgstr "Österreich"

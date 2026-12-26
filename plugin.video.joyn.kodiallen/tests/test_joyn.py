@@ -214,6 +214,59 @@ class FeaturedTest(unittest.TestCase):
         self.assertEqual([], self.titles(self.lane('HeroLane')))
 
 
+class StartPageTest(unittest.TestCase):
+    def setUp(self):
+        self.addon = catalog.JoynAddon('at')
+
+    def test_rows_and_tiles_keep_joyns_order(self):
+        blocks = [
+            FeaturedTest.lane('StandardLane', 'A'),
+            {'__typename': 'ChannelLane', 'headline': 'Radio', 'assets': [{'title': 'R', 'path': None, 'isRadio': True}]},
+            {'__typename': 'ChannelLane', 'headline': 'Libraries', 'assets': [
+                {'title': 'ORF1', 'path': '/mediatheken/orf1', 'logo': {'url': 'https://img.example/orf1'}}]},
+            {'__typename': 'BigTeaserLane', 'assets': [
+                {'title': 'Xmas', 'path': '/xmas', 'description': 'Two\nlines', 'images': [{'url': 'https://img.example/x'}]}]},
+            FeaturedTest.lane('StandardLane', 'B')]
+        lanes = list(self.addon.lanes(blocks))
+        self.assertEqual([catalog.POSTERS, catalog.SQUARE, catalog.BANNER, catalog.POSTERS], [lane[0] for lane in lanes])
+        self.assertEqual(('/mediatheken/orf1', 'ORF1'), lanes[1][2][0][3:5])
+
+    def test_a_long_grid_is_split_into_rows(self):
+        grid = FeaturedTest.lane('Grid', *['T%d' % n for n in range(40)])
+        self.assertEqual([32, 8], [len(items) for _, _, items in self.addon.rows([grid])])
+
+
+class PageTest(unittest.TestCase):
+    """Which query answers for which kind of page."""
+
+    def page(self, path, answers):
+        api = joyn_api.JoynApi.__new__(joyn_api.JoynApi)
+        asked = []
+
+        def query(name, variables=None):
+            asked.append((name, (variables or {}).get('offset')))
+            answer = answers.get(name, {})
+            return answer(variables) if callable(answer) else answer
+        api.query = query
+        return api.page(path), [name for name, _ in asked]
+
+    def test_a_theme_has_its_own_query(self):
+        blocks, asked = self.page('/collections/x', {'collection': {'page': {'blocks': [{'id': 1}]}}})
+        self.assertEqual((1, ['collection']), (len(blocks), asked))
+
+    def test_an_empty_landing_page_is_tried_as_a_channel(self):
+        blocks, asked = self.page('/puls24', {'landing': {'page': {}}, 'channel': {'page': {'blocks': [{'id': 1}]}}})
+        self.assertEqual((1, ['landing', 'channel']), (len(blocks), asked))
+
+    def test_a_library_grid_is_filled_page_by_page(self):
+        titles = [{'id': n} for n in range(40)]
+        blocks, asked = self.page('/mediatheken/x', {
+            'channel': {'page': {'blocks': [{'__typename': 'Grid', 'id': 'g'}]}},
+            'library': lambda v: {'page': {'assets': titles[v['offset']:v['offset'] + v['first']]}}})
+        self.assertEqual(titles, blocks[0]['assets'])
+        self.assertEqual(['channel', 'library', 'library'], asked)
+
+
 class FakeApi(object):
     def __init__(self, streams):
         self.streams = streams

@@ -36,6 +36,10 @@ BACKDROP = 'nextgen-web-primarycut-1920x1080'
 STILL = 'nextgen-web-livestill-503x283'
 HERO = 'HeroLane'         # Joyn's hero row: the titles a page leads with
 FEATURED = 10             # titles the start page's two cards go through
+# What a row of the start page holds: posters, or tiles that open a page.
+POSTERS, SQUARE, BANNER = 'poster', 'square', 'banner'
+TILE_LANES = {'ChannelLane': SQUARE, 'CollectionLane': SQUARE, 'BigTeaserLane': BANNER}
+GRID_ROW = 32             # titles per row when a page lists them all in one grid
 PAGE_TTL = 600            # a landing page is re-read after ten minutes
 PROPERTY = 'joyn.asset'   # what a list item's page needs to open it again
 
@@ -228,21 +232,62 @@ class JoynAddon(object):
         return info
 
     def rows(self, blocks, kinds=POSTER_KINDS, heroTitle=''):
+        return list(self.eachRow(blocks, kinds, heroTitle))
+
+    def eachRow(self, blocks, kinds=POSTER_KINDS, heroTitle=''):
         """(title, block id, [items]) for every block that holds posters.
+
+        Rows are built one at a time, so a page can show the first ones
+        while the others are still being made.
 
         Joyn's hero row has no headline of its own; it is the page's lead
         and is shown under the page's name.
         """
-        rows = []
         for block in blocks:
             items = []
             for asset in block.get('assets') or []:
                 if KINDS.get(asset.get('__typename')) in kinds:
                     self.addAsset(asset, items)
+            if not items:
+                continue
+            title = block.get('headline') or (heroTitle if block.get('__typename') == HERO else '')
+            if block.get('__typename') != 'Grid':
+                yield title, block.get('id'), items
+                continue
+            # A grid is a page's whole list; one endless row would hide most of it.
+            title = title or self.localLang(30077) or 'All titles'
+            for start in range(0, len(items), GRID_ROW):
+                part = items[start:start + GRID_ROW]
+                span = ' %d–%d' % (start + 1, start + len(part)) if len(items) > GRID_ROW else ''
+                yield title + span, block.get('id'), part
+
+    def tile(self, asset):
+        """(url, item, True, path, title) for what opens a page of its own.
+
+        A channel shows its logo, a theme or campaign its picture.
+        """
+        path, title = asset.get('path'), asset.get('title') or ''
+        if not path or asset.get('isRadio'):
+            return None
+        images = asset.get('images') or [{}]
+        item = xbmcgui.ListItem(title, offscreen=True)
+        item.setArt({'thumb': self.mediaUrl(images[0].get('url') or ''),
+                     'clearlogo': self.mediaUrl((asset.get('logo') or {}).get('url') or '')})
+        if asset.get('description'):
+            item.setProperty('joyn.text', ' '.join(asset['description'].split()))
+        return self.url('page', path=path), item, True, path, title
+
+    def lanes(self, blocks):
+        """(kind, title, [items]) for every row of the start page, in its order."""
+        for block in blocks:
+            kind = TILE_LANES.get(block.get('__typename'))
+            if kind is None:
+                for title, _, items in self.eachRow([block]):
+                    yield POSTERS, title, items
+                continue
+            items = [tile for tile in map(self.tile, block.get('assets') or []) if tile]
             if items:
-                title = block.get('headline') or (heroTitle if block.get('__typename') == HERO else '')
-                rows.append((title, block.get('id'), items))
-        return rows
+                yield kind, block.get('headline') or '', items
 
     def featured(self, blocks):
         """[(url, item, isFolder, art, year, title art)] for the featured cards.

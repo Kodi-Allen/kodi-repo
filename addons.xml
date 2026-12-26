@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <addons>
-  <addon id="plugin.video.joyn.kodiallen" name="Joyn" version="0.1.1" provider-name="Kodi Allen">
+  <addon id="plugin.video.joyn.kodiallen" name="Joyn" version="0.1.2" provider-name="Kodi Allen">
     <requires>
       <import addon="xbmc.python" version="3.0.0"/>
       <import addon="script.module.requests" version="2.22.0"/>
@@ -35,6 +35,10 @@
       <website>https://www.joyn.at/</website>
       <source>https://github.com/Kodi-Allen/kodi-repo/tree/main/plugin.video.joyn.kodiallen</source>
       <news>
+0.1.2 - The whole start page
+- Home shows every row of films and series of Joyn's start page, not only four
+- Channel libraries, themes and campaigns are on Home too and open their own page
+- Large channel libraries list their first 192 titles
 0.1.1 - Titles on the tiles
 - Every poster shows its title art, or its title as text where Joyn has none
 - The two featured cards show the first row's titles when Joyn has no hero titles

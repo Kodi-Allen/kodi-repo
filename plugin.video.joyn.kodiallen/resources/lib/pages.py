@@ -23,6 +23,7 @@ class JoynPage(xbmcgui.WindowXML):
         super(JoynPage, self).__init__(*args, **kwargs)
         self.addon = None
         self.entry = None
+        self.landing = None     # (path, title) of a page opened from a tile
         self.rowItems = {}
         self.navbar = None
         self.seriesRequested = None
@@ -38,9 +39,13 @@ class JoynPage(xbmcgui.WindowXML):
             return
         self.started = True
         self.startedAt = time.monotonic()
-        path, heading = nav.PAGES[self.entry]
+        if self.landing:
+            path, heading = self.landing
+        else:
+            path, heading = nav.PAGES[self.entry]
+            heading = self.addon.localLang(heading) or ''
         self.setProperty('joyn.page.entry', str(self.entry))
-        self.setProperty('joyn.page.heading', (self.addon.localLang(heading) or '').upper())
+        self.setProperty('joyn.page.heading', heading.upper())
         self.setProperty('joyn.page.region', self.addon.regionName)
         self.setProperty('joyn.page.fallback', self.addon.addonIcon)
         self.setProperty('joyn.page.status', self.addon.localLang(30072) or 'Loading…')
@@ -50,8 +55,10 @@ class JoynPage(xbmcgui.WindowXML):
         threading.Thread(target=self.loadRows, args=(path, heading), daemon=True).start()
 
     def loadRows(self, path, heading):
+        # A page opened from a tile already carries the tile's name on top.
+        heroTitle = (self.addon.localLang(30078) or 'Highlights') if self.landing else heading
         try:
-            rows = self.addon.rows(self.addon.page(path), heroTitle=self.addon.localLang(heading))
+            rows = self.addon.rows(self.addon.page(path), heroTitle=heroTitle)
         except Exception as err:
             # API exception messages may contain URLs; log only the type.
             self.addon.note('JOYN-PAGE %s failed: %s' % (path, type(err).__name__), xbmc.LOGERROR)
@@ -69,8 +76,10 @@ class JoynPage(xbmcgui.WindowXML):
                     return
                 self.rowItems[controlId] = items
                 self.getControl(controlId).addItems([item for _, item, _ in items])
-                self.setProperty('joyn.page.row%d' % controlId, title)
+                self.setProperty('joyn.page.row%d' % controlId, title or heroTitle)
                 used += 1
+                if self.landing and used == 1:
+                    self.setFocusId(controlId)
         with self.lock:
             if self.closed:
                 return
@@ -91,7 +100,7 @@ class JoynPage(xbmcgui.WindowXML):
             else:
                 self.addon.note('JOYN-PAGE play row=%d position=%d' % (controlId, position))
                 context.play(url, item)
-        elif controlId == self.entry:
+        elif controlId == self.entry and not self.landing:
             if ROW_CONTROLS[0] in self.rowItems:
                 self.setFocusId(ROW_CONTROLS[0])
         elif controlId in nav.ALL:
@@ -109,11 +118,15 @@ class JoynPage(xbmcgui.WindowXML):
                 self.close()
 
 
-def showPage(addon, entry, idle=None):
-    """Show a catalogue page over Home; return (navbar target, abandoned)."""
+def showPage(addon, entry, idle=None, landing=None):
+    """Show a catalogue page over Home; return (navbar target, abandoned).
+
+    A landing (path, title) shows that page instead of the navbar entry's own.
+    """
     window = JoynPage('JoynPage.xml', addon.homeDir, 'Default', '1080i')
     window.addon = addon
     window.entry = entry
+    window.landing = landing
     abandoned = False
     try:
         window.show()
