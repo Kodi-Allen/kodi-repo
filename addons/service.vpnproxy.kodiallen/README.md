@@ -48,7 +48,7 @@ From the [Kodi Allen Repository](https://github.com/Kodi-Allen/kodi-repo#install
 VPN Proxy*. Kodi then offers updates as usual.
 
 Or download the ZIP from the
-[release page](https://github.com/Kodi-Allen/kodi-repo/releases/tag/service.vpnproxy.kodiallen-0.1.0)
+[release page](https://github.com/Kodi-Allen/kodi-repo/releases/tag/service.vpnproxy.kodiallen-0.1.1)
 and use *Install from zip file*.
 
 ## Set up

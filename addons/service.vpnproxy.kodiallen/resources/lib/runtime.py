@@ -21,6 +21,22 @@ START_DELAY = 10     # services that start with Kodi keep the normal connection 
 POLL = 0.5
 STATUS = 'vpnproxy.status'
 PLUGIN = 'plugin://'
+FOCUSED = 'ListItem.FolderPath'
+CONTAINER = 'Container.PluginName'
+PLAYING = 'Player.FilenameAndPath'
+
+
+def info_labels(*names):
+    """Read info labels without blocking the Python of all other add-ons.
+
+    xbmc.getInfoLabel() waits for Kodi's graphics lock while it holds the Python
+    lock. If Kodi's main thread holds the graphics lock and needs Python, for
+    example while stopping add-ons, both wait forever. JSON-RPC releases Python.
+    """
+    answer = json.loads(xbmc.executeJSONRPC(json.dumps(
+        {'jsonrpc': '2.0', 'id': 1, 'method': 'XBMC.GetInfoLabels', 'params': {'labels': names}})))
+    result = answer.get('result') or {}
+    return [result.get(name) or '' for name in names]
 
 
 def config_path(addon):
@@ -126,7 +142,7 @@ class Service(object):
         # counts as not playing: the first requests belong to the plug-in used last.
         key = None
         if self.player.isPlaying():
-            key = xbmc.getInfoLabel('Player.FilenameAndPath')
+            key = info_labels(PLAYING)[0]
             if not key:
                 try:
                     key = self.player.getPlayingFile()
@@ -136,11 +152,11 @@ class Service(object):
         self.switch_native()
 
     def watch_window(self):
-        focused = xbmc.getInfoLabel('ListItem.FolderPath')
+        focused, container = info_labels(FOCUSED, CONTAINER)
         if focused.startswith(PLUGIN):
             self.activity.used(focused[len(PLUGIN):].partition('/')[0])
-        elif xbmc.getInfoLabel('Container.PluginName'):
-            self.activity.used(xbmc.getInfoLabel('Container.PluginName'))
+        elif container:
+            self.activity.used(container)
         elif focused and 10700 <= xbmcgui.getCurrentWindowId() < 10800:
             self.activity.left()   # live TV
 

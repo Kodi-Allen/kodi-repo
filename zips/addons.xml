@@ -478,7 +478,7 @@ v0.28.0 (2020-02-08)
     <source>https://github.com/Kodi-Allen/kodi-repo</source>
   </extension>
 </addon>
-<addon id="service.vpnproxy.kodiallen" name="VPN Proxy" version="0.1.0" provider-name="Kodi Allen">
+<addon id="service.vpnproxy.kodiallen" name="VPN Proxy" version="0.1.1" provider-name="Kodi Allen">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 	</requires>
@@ -511,8 +511,9 @@ v0.28.0 (2020-02-08)
 * Kodis eigene Netzwerkeinstellungen bleiben unverändert</description>
 		<platform>all</platform>
 		<license>GPL-3.0-or-later</license>
-		<source>https://github.com/Kodi-Allen/kodi-repo/tree/main/service.vpnproxy.kodiallen</source>
-		<news>0.1.0 - First release</news>
+		<source>https://github.com/Kodi-Allen/kodi-repo/tree/main/addons/service.vpnproxy.kodiallen</source>
+		<news>0.1.1 - Fix: Kodi could freeze, mostly when stopping or leaving Kodi
+0.1.0 - First release</news>
 		<assets>
 			<icon>resources/images/icon.png</icon>
 			<screenshot>resources/screenshots/menu.jpg</screenshot>
