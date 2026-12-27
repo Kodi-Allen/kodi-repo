@@ -12,8 +12,8 @@ by Giovanni Dante Grazioli (wargio) and is distributed through the
 | | |
 |---|---|
 | Add-on ID | `plugin.video.parkstream` |
-| Current version | 1.1.0+matrix.1 |
-| Kodi version | Kodi 21 (Omega) |
+| Current version | 1.1.1+matrix.1 |
+| Kodi version | Kodi 21 (Omega), Kodi 22 (Piers) |
 | Category | Video add-ons |
 | License | GPL-2.0-only |
 | Source code | [Kodi-Allen/plugin.video.parkstream](https://github.com/Kodi-Allen/plugin.video.parkstream) |
@@ -77,10 +77,10 @@ The appearance depends on the Kodi skin you use.
 |---|---|
 | Kodi 21 (Omega) | Tested on a Vero 4K+ (OSMC) with Kodi 21.1 |
 | Kodi 19 (Matrix), Kodi 20 (Nexus) | The add-on can be installed, but has not been tested |
-| Kodi 22 | Not tested |
+| Kodi 22 (Piers) | Tested on an Xbox with release candidate 2; plays through *InputStream Adaptive*, which Kodi offers to install if it is missing |
 
-ParkStream is a pure Python add-on without platform-specific code. Only the Vero 4K+ has been
-tested.
+ParkStream is a pure Python add-on without platform-specific code. The Vero 4K+ and the Xbox have
+been tested.
 
 ## Installation
 
@@ -103,8 +103,8 @@ Installing through the repository gives you automatic updates.
 
 ### Alternative: manual ZIP installation
 
-1. Download `plugin.video.parkstream-1.1.0+matrix.1.zip` from the
-   [ParkStream 1.1.0 release](https://github.com/Kodi-Allen/plugin.video.parkstream/releases/tag/v1.1.0).
+1. Download `plugin.video.parkstream-1.1.1+matrix.1.zip` from the
+   [ParkStream 1.1.1 release](https://github.com/Kodi-Allen/plugin.video.parkstream/releases/tag/v1.1.1).
 2. Switch on **Unknown sources** as described above.
 3. Open **Settings → Add-ons → Install from zip file** and select the downloaded file.
 
