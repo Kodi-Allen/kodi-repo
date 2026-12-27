@@ -41,6 +41,8 @@ PLAYING = 'tubitv.playing'
 PLAYBACK_DIAGNOSTIC = 'tubitv.playback.diagnostic'
 
 WIDEVINE_KEYSYSTEM = 'com.widevine.alpha'
+# Kodi for Xbox. No Widevine CDM exists for it, so a licence can never work there.
+NO_WIDEVINE_PLATFORM = 'System.Platform.UWP'
 # Tubi's licence URL is issued to its web-client context. Keep Origin,
 # Referer and User-Agent consistent with the API request while passing the raw
 # challenge and raw licence unchanged.
@@ -967,6 +969,12 @@ class myAddon(t1mAddon):
             return None
 
         if licenseUrl is not None:
+            if xbmc.getCondVisibility(NO_WIDEVINE_PLATFORM):
+                self.note('%s needs Widevine, which this platform does not have' %
+                          content.get('id'), level=xbmc.LOGWARNING)
+                xbmcgui.Dialog().notification(self.localLang(30076), self.localLang(30077),
+                                              xbmcgui.NOTIFICATION_WARNING, 10000)
+                return None
             compatible, reason = self.prepareWidevine()
             if not compatible:
                 self.note('blocked unsafe Widevine start: %s' % reason,

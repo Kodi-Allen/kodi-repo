@@ -280,6 +280,22 @@ class DrmPathTest(unittest.TestCase):
             addon.getAddonVideo('589292')
         self.assertReachesInputStream(stubs)
 
+    def test_xbox_says_why_an_encrypted_title_does_not_play(self):
+        stubs, addon = self.addon(conditions=('System.Platform.UWP', 'System.Platform.Windows'))
+        notified = stubs['xbmcgui'].Dialog.notified
+        before = len(notified)
+        addon.getAddonVideo('589292')
+        succeeded, _ = self.resolved(stubs)
+        self.assertFalse(succeeded)
+        self.assertEqual([(addon.localLang(30076), addon.localLang(30077))],
+                         [call[:2] for call in notified[before:]])
+
+    def test_xbox_still_plays_clear_titles(self):
+        stubs, addon = self.addon(conditions=('System.Platform.UWP', 'System.Platform.Windows'))
+        addon.api.content.return_value = CLEAR_TITLE
+        addon.getAddonVideo('100')
+        self.assertReachesInputStream(stubs, drm=False)
+
     def test_macos_with_its_own_cdm_name_reaches_inputstream(self):
         self.writeCdm(os.path.join(self.home, 'cdm', 'libwidevinecdm.dylib'), b'\xcf\xfa\xed\xfe')
         stubs, addon = self.addon(conditions=('System.Platform.OSX',))

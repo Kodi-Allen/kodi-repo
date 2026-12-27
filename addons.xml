@@ -252,7 +252,7 @@ ParkStream is an independently maintained fork of plugin.video.southpark_unoffic
 		</assets>
 	</extension>
 </addon>
-<addon id="plugin.video.tubitv" name="TubiTV" version="2026.12.27" provider-name="Lunatixz, Breezyslasher, Kodi Allen">
+<addon id="plugin.video.tubitv" name="TubiTV" version="2026.12.27.1" provider-name="Lunatixz, Breezyslasher, Kodi Allen">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="script.module.t1mlib" version="4.0.9"/>
@@ -265,7 +265,7 @@ ParkStream is an independently maintained fork of plugin.video.southpark_unoffic
 	</extension>
 	<extension point="xbmc.service" library="service.py"/>
 	<extension point="xbmc.addon.metadata">
-		<path>zips/plugin.video.tubitv/plugin.video.tubitv-2026.12.27.zip</path>
+		<path>zips/plugin.video.tubitv/plugin.video.tubitv-2026.12.27.1.zip</path>
 		<summary lang="en_GB">Free films, TV shows and live channels from Tubi</summary>
 		<description lang="en_GB">Tubi has a large library of free, ad-supported films, TV shows and live channels. Unofficial add-on, not affiliated with Tubi.
 
@@ -285,6 +285,10 @@ ParkStream is an independently maintained fork of plugin.video.southpark_unoffic
 		<website>https://tubitv.com/</website>
 	<source>https://github.com/Kodi-Allen/kodi-repo/tree/main/addons/plugin.video.tubitv</source>
 		<news>
+2026.12.27.1 - Copy-protected titles on Xbox
+- Kodi on Xbox has no Widevine. Copy-protected titles now say so instead of
+  ending in a decryptor error. All other titles play as before.
+
 2026.12.27 - Faster start
 - Titles and channels started from the add-on's own pages begin several seconds sooner
 

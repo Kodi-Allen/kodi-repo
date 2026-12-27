@@ -262,6 +262,8 @@ InputStream Adaptive can use. Clear titles and Live TV never need one.
   Widevine for InputStream Adaptive.
 - Some older Linux, OSMC and ARM-based systems need InputStream Helper or a
   manually maintained, compatible Widevine CDM setup.
+- Kodi on Xbox has no Widevine at all. Clear titles and Live TV play there; for
+  an encrypted title the add-on says so instead of starting it.
 
 The add-on does not require or check a particular Widevine path, version or
 InputStream Helper layout. It hands encrypted titles to Kodi and InputStream
@@ -271,7 +273,7 @@ setup differs from the standard InputStream Helper layout. Whether a given
 device can decode a given title is decided by Kodi, InputStream Adaptive, the
 CDM and Tubi's licence server, not by the add-on.
 
-The one case the add-on refuses is a CDM that would crash Kodi: a library that
+Apart from Xbox, the one case the add-on refuses is a CDM that would crash Kodi: a library that
 uses packed `DT_RELR` relocations on a system whose dynamic loader cannot
 process them. It is detected from the file without loading it, and you get a
 message instead of a crash.

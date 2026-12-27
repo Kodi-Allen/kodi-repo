@@ -80,3 +80,11 @@ msgstr "Keine Titel verfügbar. Mit Zurück zum Menü."
 msgctxt "#30074"
 msgid "Could not load titles. Press Back and try again."
 msgstr "Titel konnten nicht geladen werden. Zurück und erneut versuchen."
+
+msgctxt "#30076"
+msgid "Copy-protected title"
+msgstr "Kopiergeschützter Titel"
+
+msgctxt "#30077"
+msgid "Needs Widevine copy protection, which Kodi does not have on Xbox."
+msgstr "Braucht den Kopierschutz Widevine. Den gibt es für Kodi auf der Xbox nicht."
